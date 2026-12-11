@@ -29,7 +29,7 @@ const D={
         ]
       ],
       "philo": "Kiểm soát có mục đích, tấn công dọc, Baggio tự do sáng tạo; Hakimi và Raphinha tạo chiều sâu.",
-      "note": "Hạng 2 AE sau vòng 28; chung kết King’s Cup; dừng bước vòng 1/8 C1."
+      "note": "Hạng 2 AE sau vòng 28; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1."
     },
     {
       "name": "Messi × R9 XI",
@@ -184,7 +184,7 @@ const D={
         ]
       ],
       "philo": "Tấn công trực diện qua trung lộ, Laudrup cung cấp bóng cho hai tiền đạo; tiền vệ mạnh và kỹ thuật.",
-      "note": "Hạng 4 mùa trước và sau vòng 28 mùa này; đối thủ MCTN tại chung kết cúp."
+      "note": "Hạng 4 mùa trước và sau vòng 28 mùa này; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết."
     },
     {
       "name": "Shevchenko XI",
