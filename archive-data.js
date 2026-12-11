@@ -1,0 +1,1288 @@
+const D={
+  "clubs": [
+    {
+      "name": "MCTN",
+      "league": "AE League",
+      "rating": 9.35,
+      "form": "4-2-1-3",
+      "rows": [
+        [
+          "Ronaldinho",
+          "CR7",
+          "Raphinha"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bruno G.",
+          "Xabi Alonso"
+        ],
+        [
+          "Cucurella",
+          "Pepe",
+          "Baresi",
+          "Hakimi"
+        ],
+        [
+          "Donnarumma"
+        ]
+      ],
+      "philo": "Kiểm soát có mục đích, tấn công dọc, Baggio tự do sáng tạo; Hakimi và Raphinha tạo chiều sâu.",
+      "note": "Hạng 2 AE sau vòng 28; chung kết King’s Cup; dừng bước vòng 1/8 C1."
+    },
+    {
+      "name": "Messi × R9 XI",
+      "league": "AE League",
+      "rating": 9.6,
+      "form": "4-2-1-3",
+      "rows": [
+        [
+          "Vinícius Jr.",
+          "Ronaldo Nazário",
+          "Yamal"
+        ],
+        [
+          "Messi"
+        ],
+        [
+          "Vieira",
+          "Rodri"
+        ],
+        [
+          "Nuno Mendes",
+          "Nesta",
+          "Saliba",
+          "Lahm"
+        ],
+        [
+          "Alisson"
+        ]
+      ],
+      "philo": "Messi tự do kiến thiết, R9 kết thúc; hai cánh kéo giãn, Vieira – Rodri cân bằng.",
+      "note": "ĐKVĐ AE; tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp."
+    },
+    {
+      "name": "Zidane XI",
+      "league": "AE League",
+      "rating": 9.5,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "Mbappé",
+          "Van Basten"
+        ],
+        [
+          "Zidane"
+        ],
+        [
+          "Modrić",
+          "Valverde"
+        ],
+        [
+          "Makélélé"
+        ],
+        [
+          "Theo Hernández",
+          "Cannavaro",
+          "Van Dijk",
+          "Cafu"
+        ],
+        [
+          "Courtois"
+        ]
+      ],
+      "philo": "Kim cương kiểm soát trung lộ; Makélélé giữ trụ, hai hậu vệ biên tạo chiều rộng.",
+      "note": "Á quân AE và C1 mùa trước; hạng 7 sau vòng 28, Makélélé đang chấn thương."
+    },
+    {
+      "name": "Henry XI",
+      "league": "AE League",
+      "rating": 9.15,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Henry"
+        ],
+        [
+          "Hazard",
+          "Bergkamp",
+          "Saka"
+        ],
+        [
+          "Rice",
+          "Essien"
+        ],
+        [
+          "Ashley Cole",
+          "Sergio Ramos",
+          "Gabriel",
+          "Dani Alves"
+        ],
+        [
+          "Raya"
+        ]
+      ],
+      "philo": "Chuyển trạng thái nhanh; Henry lệch trái, Bergkamp kiến thiết, Hazard và Saka đột phá.",
+      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp."
+    },
+    {
+      "name": "Maldini XI",
+      "league": "AE League",
+      "rating": 9.35,
+      "form": "5-3-2",
+      "rows": [
+        [
+          "Eto’o",
+          "Griezmann"
+        ],
+        [
+          "Davids",
+          "Roy Keane",
+          "Barella"
+        ],
+        [
+          "Zambrotta",
+          "Maldini",
+          "Chiellini",
+          "Rüdiger",
+          "Carvajal"
+        ],
+        [
+          "Oblak"
+        ]
+      ],
+      "philo": "Iron Wall: khối phòng ngự năm người, trung tuyến quyết liệt và phản công nhanh.",
+      "note": "Dẫn đầu AE sau vòng 28; thua MCTN 0–1 tại tứ kết cúp."
+    },
+    {
+      "name": "Eusébio–Kempes XI",
+      "league": "AE League",
+      "rating": 9.45,
+      "form": "4-3-1-2",
+      "rows": [
+        [
+          "Kempes",
+          "Eusébio"
+        ],
+        [
+          "Michael Laudrup"
+        ],
+        [
+          "Schweinsteiger",
+          "De Rossi",
+          "Gündoğan"
+        ],
+        [
+          "Facchetti",
+          "R. Carvalho",
+          "C. Romero",
+          "Carlos Alberto"
+        ],
+        [
+          "Schmeichel"
+        ]
+      ],
+      "philo": "Tấn công trực diện qua trung lộ, Laudrup cung cấp bóng cho hai tiền đạo; tiền vệ mạnh và kỹ thuật.",
+      "note": "Hạng 4 mùa trước và sau vòng 28 mùa này; đối thủ MCTN tại chung kết cúp."
+    },
+    {
+      "name": "Shevchenko XI",
+      "league": "AE League",
+      "rating": 9.4,
+      "form": "4-3-2-1",
+      "rows": [
+        [
+          "Shevchenko"
+        ],
+        [
+          "Rui Costa",
+          "Hagi"
+        ],
+        [
+          "Seedorf",
+          "Redondo",
+          "Ballack"
+        ],
+        [
+          "Brehme",
+          "Scirea",
+          "Des Walker",
+          "Bergomi"
+        ],
+        [
+          "Dino Zoff"
+        ]
+      ],
+      "philo": "Controlled Verticality: kiểm soát để xuyên phá; hai nhạc trưởng hỗ trợ Shevchenko.",
+      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất."
+    },
+    {
+      "name": "Kaká XI",
+      "league": "AE Championship",
+      "rating": 8.55,
+      "form": "4-3-2-1",
+      "rows": [
+        [
+          "Giroud"
+        ],
+        [
+          "Kaká 06/07",
+          "Pedro"
+        ],
+        [
+          "Matuidi",
+          "Brozović",
+          "Gattuso"
+        ],
+        [
+          "Filipe Luís",
+          "Godín",
+          "Miranda",
+          "Azpilicueta"
+        ],
+        [
+          "Keylor Navas"
+        ]
+      ],
+      "philo": "Kaká là trung tâm sáng tạo và tăng tốc; Giroud làm tường, tuyến giữa giữ cân bằng.",
+      "note": "Thống trị Championship; thua Henry XI 2–3 sau hiệp phụ. Tương lai phải bán Kaká để cứu CLB, chưa rõ bến đỗ."
+    },
+    {
+      "name": "Pelé XI",
+      "league": "DK League",
+      "rating": 9.4,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Nico Williams",
+          "Pelé",
+          "Garrincha"
+        ],
+        [
+          "Xavi",
+          "Yaya Touré"
+        ],
+        [
+          "Tchouaméni"
+        ],
+        [
+          "Davies",
+          "Bobby Moore",
+          "Puyol",
+          "Reece James"
+        ],
+        [
+          "Yashin"
+        ]
+      ],
+      "philo": "Pelé trung phong tự do; Xavi điều tiết, Garrincha đột biến; kỹ thuật kết hợp thể lực.",
+      "note": "Bị Rooney XI loại ở vòng 1/8 C1."
+    },
+    {
+      "name": "Maradona XI",
+      "league": "DK League",
+      "rating": 9.3,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "Romário",
+          "Haaland"
+        ],
+        [
+          "Maradona"
+        ],
+        [
+          "Iniesta",
+          "Vitinha"
+        ],
+        [
+          "Rijkaard"
+        ],
+        [
+          "Roberto Carlos",
+          "Desailly",
+          "Rúben Dias",
+          "Koundé"
+        ],
+        [
+          "Buffon"
+        ]
+      ],
+      "philo": "Maradona định hướng tấn công; Iniesta và Vitinha đưa bóng qua tuyến, Rijkaard giữ trụ.",
+      "note": "Haaland từng thuộc MCTN; bán kết C1 mùa trước."
+    },
+    {
+      "name": "Cruyff × Beckenbauer XI",
+      "league": "HL League",
+      "rating": 9.65,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Cruyff"
+        ],
+        [
+          "Neymar",
+          "De Bruyne",
+          "Salah"
+        ],
+        [
+          "Matthäus",
+          "Kanté"
+        ],
+        [
+          "Robertson",
+          "Beckenbauer",
+          "Vidić",
+          "Zanetti"
+        ],
+        [
+          "Neuer"
+        ]
+      ],
+      "philo": "Bóng đá tổng lực hiện đại, số 9 ảo và hoán đổi vị trí; pressing thu hồi bóng nhanh.",
+      "note": "ĐKVĐ C1; Cruyff giành QBV mùa trước."
+    },
+    {
+      "name": "Lewandowski XI",
+      "league": "HL League",
+      "rating": 9.45,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Lewandowski"
+        ],
+        [
+          "Ribéry",
+          "Müller",
+          "Robben"
+        ],
+        [
+          "Busquets",
+          "F. de Jong"
+        ],
+        [
+          "Gvardiol",
+          "Stam",
+          "Bastoni",
+          "Thuram"
+        ],
+        [
+          "Čech"
+        ]
+      ],
+      "philo": "Tuyển dụng theo hệ thống; pressing đồng bộ, khai thác half-space, thoát pressing bằng cặp trụ.",
+      "note": "Loại MCTN 6–4 ở vòng 1/8 C1, Lewandowski ghi 5 bàn."
+    },
+    {
+      "name": "Rooney XI",
+      "league": "UK League",
+      "rating": 9.4,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Gordon",
+          "Rooney",
+          "Figo"
+        ],
+        [
+          "Lampard",
+          "Kroos"
+        ],
+        [
+          "Kimmich"
+        ],
+        [
+          "Marcelo",
+          "Kohler",
+          "Ferdinand",
+          "Walker"
+        ],
+        [
+          "Kahn"
+        ]
+      ],
+      "philo": "Cường độ cao, Rooney lùi kết nối, Lampard băng lên; Kroos và Kimmich điều tiết.",
+      "note": "Figo thay Joe Cole; Gordon từng thuộc MCTN. Đi tiếp tại C1."
+    }
+  ],
+  "hist": [
+    {
+      "name": "01 · Isco I",
+      "league": "GĐ 1",
+      "rating": null,
+      "form": "4-3-3 tấn công",
+      "rows": [
+        [
+          "Gordon",
+          "Højlund",
+          "Raphinha"
+        ],
+        [
+          "Isco"
+        ],
+        [
+          "Delgado",
+          "Bellingham"
+        ],
+        [
+          "Digne",
+          "Maguire",
+          "Huijsen",
+          "Blind"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Isco là thủ lĩnh sáng tạo đầu tiên.",
+      "note": "OVR 118 · 18,251 tỷ coin",
+      "photo": "lineup1"
+    },
+    {
+      "name": "02 · Isco II",
+      "league": "GĐ 2",
+      "rating": null,
+      "form": "4-3-3 tấn công",
+      "rows": [
+        [
+          "Gordon",
+          "Højlund",
+          "Raphinha"
+        ],
+        [
+          "Isco"
+        ],
+        [
+          "Bellingham",
+          "Pirlo"
+        ],
+        [
+          "Digne",
+          "Pepe",
+          "Bremer",
+          "Huijsen"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Pirlo và Pepe góp phần nâng cấp trục dọc.",
+      "note": "OVR 119 · 27,578 tỷ coin",
+      "photo": "lineup2"
+    },
+    {
+      "name": "03 · Thế hệ GHO",
+      "league": "GĐ 3",
+      "rating": null,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Gordon",
+          "Haaland",
+          "Olise"
+        ],
+        [
+          "Bellingham",
+          "Pirlo",
+          "Pedri"
+        ],
+        [
+          "Pacho",
+          "Baresi",
+          "Pepe",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Bộ ba GHO sát cánh 5 mùa.",
+      "note": "OVR 123 · 60,534 tỷ coin",
+      "photo": "lineup3"
+    },
+    {
+      "name": "04 · Baggio ở vị trí ST",
+      "league": "GĐ 4",
+      "rating": null,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Gordon",
+          "Baggio",
+          "Olise"
+        ],
+        [
+          "Pedri",
+          "Pirlo",
+          "Bellingham"
+        ],
+        [
+          "Pacho",
+          "Pepe",
+          "Baresi",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Baggio được thử nghiệm ở trung phong.",
+      "note": "OVR 123 · 71,110 tỷ coin",
+      "photo": "lineup4"
+    },
+    {
+      "name": "05 · GHO và Baggio",
+      "league": "GĐ 4",
+      "rating": null,
+      "form": "4-3-3 tấn công",
+      "rows": [
+        [
+          "Gordon",
+          "Haaland",
+          "Olise"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Pedri",
+          "Bellingham"
+        ],
+        [
+          "Pacho",
+          "Pepe",
+          "Baresi",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Baggio lùi về CAM, Haaland trở lại trung phong.",
+      "note": "OVR 123 · 71,110 tỷ coin",
+      "photo": "lineup5"
+    },
+    {
+      "name": "06 · Kane – Haaland",
+      "league": "GĐ 4",
+      "rating": null,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "Kane",
+          "Haaland"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bellingham",
+          "Pedri"
+        ],
+        [
+          "Pirlo"
+        ],
+        [
+          "Gordon",
+          "Pepe",
+          "Baresi",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Thử nghiệm hai trung phong; Gordon đá LB theo ảnh.",
+      "note": "OVR 124 · 77,630 tỷ coin",
+      "photo": "lineup6"
+    },
+    {
+      "name": "07 · CR7 – Kane",
+      "league": "GĐ 4",
+      "rating": null,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "CR7",
+          "Kane"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bellingham",
+          "Pedri"
+        ],
+        [
+          "Pirlo"
+        ],
+        [
+          "Pacho",
+          "Pepe",
+          "Baresi",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "CR7 xuất hiện trong hệ thống kim cương.",
+      "note": "OVR 124",
+      "photo": "lineup7"
+    },
+    {
+      "name": "08 · Bruno giữ trụ",
+      "league": "GĐ 5",
+      "rating": null,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "CR7",
+          "Kane"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bellingham",
+          "Pedri"
+        ],
+        [
+          "Bruno G."
+        ],
+        [
+          "Shaw",
+          "Pepe",
+          "Baresi",
+          "Dest"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Bruno thay Pirlo ở vị trí CDM, Shaw đá LB.",
+      "note": "OVR 125 · 96,240 tỷ coin",
+      "photo": "lineup8"
+    },
+    {
+      "name": "Kane – phiên bản cuối",
+      "league": "GĐ 5",
+      "rating": null,
+      "form": "4-1-2-1-2",
+      "rows": [
+        [
+          "CR7",
+          "Kane"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bellingham",
+          "Pedri"
+        ],
+        [
+          "Bruno G."
+        ],
+        [
+          "Dest",
+          "Pepe",
+          "Baresi",
+          "Hakimi"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "CR7 – Kane – Baggio; Hakimi mở chiều rộng.",
+      "note": "OVR 126 · 124,35 tỷ coin · hạng 4 AE"
+    },
+    {
+      "name": "09 · Kvara – CR7 – Raphinha",
+      "league": "GĐ 6",
+      "rating": null,
+      "form": "4-3-3 tấn công",
+      "rows": [
+        [
+          "Kvaratskhelia",
+          "CR7",
+          "Raphinha"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bellingham",
+          "Pedri"
+        ],
+        [
+          "Dest",
+          "Baresi",
+          "Pepe",
+          "Hakimi"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Trở lại tấn công hai cánh, Hakimi đá RB.",
+      "note": "OVR 126",
+      "photo": "lineup9"
+    },
+    {
+      "name": "10 · Xabi Alonso và hai CDM",
+      "league": "GĐ 7",
+      "rating": null,
+      "form": "4-2-1-3",
+      "rows": [
+        [
+          "Kvaratskhelia",
+          "CR7",
+          "Raphinha"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bruno G.",
+          "Xabi Alonso"
+        ],
+        [
+          "Dest",
+          "Baresi",
+          "Pepe",
+          "Hakimi"
+        ],
+        [
+          "Ter Stegen"
+        ]
+      ],
+      "philo": "Hai tiền vệ trụ giúp Baggio tự do hơn.",
+      "note": "OVR 126",
+      "photo": "lineup10"
+    },
+    {
+      "name": "MCTN phục hưng",
+      "league": "GĐ 8 · Hiện tại",
+      "rating": 9.35,
+      "form": "4-2-1-3",
+      "rows": [
+        [
+          "Ronaldinho",
+          "CR7",
+          "Raphinha"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bruno G.",
+          "Xabi Alonso"
+        ],
+        [
+          "Cucurella",
+          "Pepe",
+          "Baresi",
+          "Hakimi"
+        ],
+        [
+          "Donnarumma"
+        ]
+      ],
+      "philo": "Baggio đội trưởng; Ronaldinho phục hưng; Raphinha trưởng thành.",
+      "note": "Điểm prime 9.35/10; OVR toàn đội hiện tại chưa xác nhận"
+    }
+  ],
+  "nt": [
+    {
+      "name": "Brazil",
+      "league": "Nam Mỹ",
+      "rating": 9.8,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "R9"
+        ],
+        [
+          "Ronaldinho",
+          "Pelé",
+          "Garrincha"
+        ],
+        [
+          "Didi",
+          "Casemiro"
+        ],
+        [
+          "Roberto Carlos",
+          "Thiago Silva",
+          "Lúcio",
+          "Cafu"
+        ],
+        [
+          "Gilmar"
+        ]
+      ],
+      "philo": "Cafu đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Mexico",
+      "league": "CONCACAF",
+      "rating": 8.75,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Hugo Sánchez"
+        ],
+        [
+          "Guardado",
+          "Blanco",
+          "Vela"
+        ],
+        [
+          "Torrado",
+          "Pável Pardo"
+        ],
+        [
+          "Salcido",
+          "Claudio Suárez",
+          "Márquez",
+          "Carmona"
+        ],
+        [
+          "Campos"
+        ]
+      ],
+      "philo": "Márquez đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Pháp",
+      "league": "Châu Âu",
+      "rating": 9.75,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Benzema"
+        ],
+        [
+          "Henry",
+          "Zidane",
+          "Mbappé"
+        ],
+        [
+          "Vieira",
+          "Makélélé"
+        ],
+        [
+          "Lizarazu",
+          "Desailly",
+          "Blanc",
+          "Thuram"
+        ],
+        [
+          "Lloris"
+        ]
+      ],
+      "philo": "Zidane đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Uruguay",
+      "league": "Nam Mỹ",
+      "rating": 9.35,
+      "form": "4-3-1-2",
+      "rows": [
+        [
+          "Suárez",
+          "Cavani"
+        ],
+        [
+          "Forlán"
+        ],
+        [
+          "Francescoli",
+          "Varela",
+          "Valverde"
+        ],
+        [
+          "V. R. Andrade",
+          "Godín",
+          "Nasazzi",
+          "J. L. Andrade"
+        ],
+        [
+          "Mazurkiewicz"
+        ]
+      ],
+      "philo": "Varela đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Đức",
+      "league": "Châu Âu",
+      "rating": 9.8,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Gerd Müller"
+        ],
+        [
+          "Rummenigge",
+          "Fritz Walter",
+          "Thomas Müller"
+        ],
+        [
+          "Kroos",
+          "Matthäus"
+        ],
+        [
+          "Breitner",
+          "Kohler",
+          "Beckenbauer",
+          "Lahm"
+        ],
+        [
+          "Neuer"
+        ]
+      ],
+      "philo": "Beckenbauer đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Colombia",
+      "league": "Nam Mỹ",
+      "rating": 8.95,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Falcao"
+        ],
+        [
+          "Luis Díaz",
+          "Valderrama",
+          "James"
+        ],
+        [
+          "L. Álvarez",
+          "F. Rincón"
+        ],
+        [
+          "Armero",
+          "Yepes",
+          "I. Córdoba",
+          "Zúñiga"
+        ],
+        [
+          "Higuita"
+        ]
+      ],
+      "philo": "Valderrama đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Anh",
+      "league": "Châu Âu",
+      "rating": 9.5,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Kane"
+        ],
+        [
+          "Rooney",
+          "B. Charlton",
+          "Beckham"
+        ],
+        [
+          "Scholes",
+          "Gerrard"
+        ],
+        [
+          "Ashley Cole",
+          "Bobby Moore",
+          "Ferdinand",
+          "Walker"
+        ],
+        [
+          "Gordon Banks"
+        ]
+      ],
+      "philo": "Bobby Moore đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Bỉ",
+      "league": "Châu Âu",
+      "rating": 9.2,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Lukaku"
+        ],
+        [
+          "Hazard",
+          "De Bruyne",
+          "Ceulemans"
+        ],
+        [
+          "Scifo",
+          "Witsel"
+        ],
+        [
+          "Vertonghen",
+          "Kompany",
+          "P. Albert",
+          "Gerets"
+        ],
+        [
+          "Courtois"
+        ]
+      ],
+      "philo": "Kompany đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Argentina",
+      "league": "Nam Mỹ",
+      "rating": 9.8,
+      "form": "4-3-1-2",
+      "rows": [
+        [
+          "Batistuta",
+          "Messi"
+        ],
+        [
+          "Maradona"
+        ],
+        [
+          "Di María",
+          "Redondo",
+          "Mascherano"
+        ],
+        [
+          "Marzolini",
+          "Passarella",
+          "Ayala",
+          "Zanetti"
+        ],
+        [
+          "Fillol"
+        ]
+      ],
+      "philo": "Maradona đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Croatia",
+      "league": "Châu Âu",
+      "rating": 9.15,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Perišić",
+          "Šuker",
+          "Mandžukić"
+        ],
+        [
+          "Boban",
+          "Brozović",
+          "Modrić"
+        ],
+        [
+          "Jarni",
+          "Gvardiol",
+          "D. Šimić",
+          "Srna"
+        ],
+        [
+          "Subašić"
+        ]
+      ],
+      "philo": "Modrić đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Hà Lan",
+      "league": "Châu Âu",
+      "rating": 9.7,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Cruyff",
+          "Van Basten",
+          "Robben"
+        ],
+        [
+          "Neeskens",
+          "Rijkaard",
+          "Gullit"
+        ],
+        [
+          "Krol",
+          "Van Dijk",
+          "Koeman",
+          "Suurbier"
+        ],
+        [
+          "Van der Sar"
+        ]
+      ],
+      "philo": "Cruyff đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Morocco",
+      "league": "Châu Phi",
+      "rating": 8.7,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Faras"
+        ],
+        [
+          "Bouderbala",
+          "Timoumi",
+          "Ziyech"
+        ],
+        [
+          "Dolmy",
+          "Amrabat"
+        ],
+        [
+          "El Hadrioui",
+          "Naybet",
+          "Benatia",
+          "Hakimi"
+        ],
+        [
+          "Badou Zaki"
+        ]
+      ],
+      "philo": "Naybet đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Ý",
+      "league": "Châu Âu",
+      "rating": 9.75,
+      "form": "4-3-1-2",
+      "rows": [
+        [
+          "Riva",
+          "Meazza"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Tardelli",
+          "Pirlo",
+          "Gattuso"
+        ],
+        [
+          "Maldini",
+          "Baresi",
+          "Nesta",
+          "Bergomi"
+        ],
+        [
+          "Buffon"
+        ]
+      ],
+      "philo": "Maldini đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Nhật Bản",
+      "league": "Châu Á",
+      "rating": 8.6,
+      "form": "4-2-3-1",
+      "rows": [
+        [
+          "Kamamoto"
+        ],
+        [
+          "Kagawa",
+          "Nakata",
+          "Honda"
+        ],
+        [
+          "Y. Endo",
+          "Hasebe"
+        ],
+        [
+          "Nagatomo",
+          "Yoshida",
+          "Tomiyasu",
+          "Uchida"
+        ],
+        [
+          "Kawaguchi"
+        ]
+      ],
+      "philo": "Hasebe đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Tây Ban Nha",
+      "league": "Châu Âu",
+      "rating": 9.7,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "Villa",
+          "Raúl",
+          "Amancio"
+        ],
+        [
+          "Iniesta",
+          "Busquets",
+          "Xavi"
+        ],
+        [
+          "Alba",
+          "Puyol",
+          "Hierro",
+          "Ramos"
+        ],
+        [
+          "Casillas"
+        ]
+      ],
+      "philo": "Casillas đội trưởng",
+      "note": ""
+    },
+    {
+      "name": "Bồ Đào Nha",
+      "league": "Châu Âu",
+      "rating": 9.45,
+      "form": "4-3-3",
+      "rows": [
+        [
+          "CR7",
+          "Eusébio",
+          "Figo"
+        ],
+        [
+          "Rui Costa",
+          "Paulo Sousa",
+          "Coluna"
+        ],
+        [
+          "Nuno Mendes",
+          "Ricardo Carvalho",
+          "Pepe",
+          "Cancelo"
+        ],
+        [
+          "Vítor Baía"
+        ]
+      ],
+      "philo": "CR7 đội trưởng",
+      "note": ""
+    }
+  ]
+};
+D.assets = MCTN_ASSETS;
