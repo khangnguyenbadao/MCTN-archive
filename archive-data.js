@@ -3,7 +3,7 @@ const D={
     {
       "name": "MCTN",
       "league": "AE League",
-      "rating": 9.35,
+      "rating": 9.4,
       "form": "4-2-1-3",
       "rows": [
         [
@@ -15,7 +15,7 @@ const D={
           "Baggio"
         ],
         [
-          "Bruno G.",
+          "Essien",
           "Xabi Alonso"
         ],
         [
@@ -28,8 +28,61 @@ const D={
           "Donnarumma"
         ]
       ],
-      "philo": "Kiểm soát có mục đích, tấn công dọc, Baggio tự do sáng tạo; Hakimi và Raphinha tạo chiều sâu.",
-      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình 4-2-1-3 đang lưu là đội hình mùa 19, chưa xác nhận XI mùa 20."
+      "philo": "Mùa 20: Essien tranh chấp và che chắn trước cặp trung vệ, Xabi Alonso điều tiết, Baggio tổ chức; Thuram có thể đá CB hoặc RB. Hàng công Ronaldinho – CR7 – Raphinha giữ nguyên.",
+      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Sơ đồ trong hồ sơ là phương án thử nghiệm từ ảnh 1 (Thuram dự bị), KHÔNG phải đội hình hay ảnh đại diện chính thức mùa 20. Các biến thể: Thuram RB thay Hakimi; Thuram RCB thay Baresi hoặc Pepe; Hakimi LB, Thuram RB. Vai trò Baresi thủ lĩnh hàng thủ, Baggio đội trưởng vẫn giữ.",
+      "lineupStatus": "Mùa 20 · phương án từ ảnh 1, chưa chính thức",
+      "variants": [
+        {
+          "name": "A — Hàng thủ cũ",
+          "defenders": [
+            "Cucurella",
+            "Pepe",
+            "Baresi",
+            "Hakimi"
+          ],
+          "source": "Ảnh 1"
+        },
+        {
+          "name": "B — Thuram đá RB",
+          "defenders": [
+            "Cucurella",
+            "Pepe",
+            "Baresi",
+            "Thuram"
+          ],
+          "source": "Ảnh 2"
+        },
+        {
+          "name": "C — Thuram đá RCB",
+          "defenders": [
+            "Cucurella",
+            "Pepe",
+            "Thuram",
+            "Hakimi"
+          ],
+          "source": "Ảnh 3"
+        },
+        {
+          "name": "D — Giữ thủ lĩnh Baresi",
+          "defenders": [
+            "Cucurella",
+            "Baresi",
+            "Thuram",
+            "Hakimi"
+          ],
+          "source": "Phân tích chiến thuật"
+        },
+        {
+          "name": "E — Hakimi đổi biên",
+          "defenders": [
+            "Hakimi",
+            "Pepe",
+            "Baresi",
+            "Thuram"
+          ],
+          "source": "Phương án người dùng nêu"
+        }
+      ]
     },
     {
       "name": "Messi XI",
@@ -43,7 +96,7 @@ const D={
           "Yamal"
         ],
         [
-          "Chưa công bố"
+          "Florian Wirtz"
         ],
         [
           "Vieira",
@@ -59,8 +112,9 @@ const D={
           "Alisson"
         ]
       ],
-      "philo": "Mùa 20: Messi đá số 9 ảo sau khi Ronaldo Nazário rời đội; đội hình mới chưa hoàn tất.",
-      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League."
+      "philo": "Messi vận hành số 9 ảo: lùi kết nối và mở khoảng trống cho Vinícius Jr. cùng Yamal xâm nhập. Wirtz chơi lệch nửa không gian, tăng cường những pha chạy không bóng.",
+      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League. Wirtz là lựa chọn bổ sung do trợ lý đề xuất cho vị trí hộ công, chưa được chủ vũ trụ xác nhận.",
+      "lineupStatus": "Mùa 20 · Wirtz do trợ lý đề xuất"
     },
     {
       "name": "Zidane XI",
@@ -106,12 +160,12 @@ const D={
         ],
         [
           "Hazard",
-          "Chưa công bố",
+          "Bergkamp",
           "Saka"
         ],
         [
           "Rice",
-          "Essien"
+          "Moisés Caicedo"
         ],
         [
           "Ashley Cole",
@@ -124,7 +178,8 @@ const D={
         ]
       ],
       "philo": "Chuyển trạng thái nhanh; Henry lệch trái, Bergkamp kiến thiết, Hazard và Saka đột phá.",
-      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Vị trí thay thế chưa công bố."
+      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Vị trí thay thế chưa công bố. Bergkamp tiếp tục giữ vai trò số 10 như hồ sơ cũ; Caicedo là đề xuất thay Essien, chưa xác nhận.",
+      "lineupStatus": "Mùa 20 · Caicedo do trợ lý đề xuất"
     },
     {
       "name": "Maldini XI",
@@ -196,8 +251,8 @@ const D={
           "Shevchenko"
         ],
         [
-          "Rui Costa",
-          "Hagi"
+          "Kaká",
+          "Rui Costa"
         ],
         [
           "Seedorf",
@@ -214,8 +269,9 @@ const D={
           "Dino Zoff"
         ]
       ],
-      "philo": "Controlled Verticality: kiểm soát để xuyên phá; hai nhạc trưởng hỗ trợ Shevchenko.",
-      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố."
+      "philo": "Hai nhạc trưởng Kaká và Rui Costa hỗ trợ Shevchenko trong 4-3-2-1; Seedorf, Redondo, Ballack giữ nhịp. Hagi chuyển sang phương án xoay tua trong bản đề xuất.",
+      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố. Đề xuất XI mùa 20: Kaká thay Hagi đá phía sau Shevchenko, Rui Costa giữ chỗ; chưa chốt canon đội hình.",
+      "lineupStatus": "Mùa 20 · đội hình đề xuất"
     },
     {
       "name": "Kaká XI (lịch sử)",
@@ -365,14 +421,15 @@ const D={
           "Gvardiol",
           "Stam",
           "Bastoni",
-          "Chưa công bố"
+          "Benjamin Pavard"
         ],
         [
           "Čech"
         ]
       ],
       "philo": "Tuyển dụng theo hệ thống; pressing đồng bộ, khai thác half-space, thoát pressing bằng cặp trụ.",
-      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn). Mùa 20: Lilian Thuram rời đội ngay sau chức vô địch C1 để gia nhập MCTN; nguyên nhân chưa xác định."
+      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn). Mùa 20: Lilian Thuram rời đội ngay sau chức vô địch C1 để gia nhập MCTN; nguyên nhân chưa xác định. Benjamin Pavard được đề xuất thay Thuram ở RB, duy trì chất lượng phòng ngự; chưa xác nhận.",
+      "lineupStatus": "Mùa 20 · Pavard do trợ lý đề xuất"
     },
     {
       "name": "Rooney XI",
@@ -409,53 +466,65 @@ const D={
       "name": "Kane XI",
       "league": "UK League",
       "rating": null,
-      "form": "Chưa công bố",
+      "form": "4-2-3-1",
       "rows": [
         [
+          "Harry Kane"
+        ],
+        [
           "Son Heung-min",
-          "Harry Kane",
+          "Jude Bellingham",
           "Michael Olise"
         ],
         [
-          "Jude Bellingham"
+          "Casemiro",
+          "Bernardo Silva"
         ],
         [
-          "Chưa công bố"
+          "Luke Shaw",
+          "John Terry",
+          "Raphaël Varane",
+          "Trent Alexander-Arnold"
         ],
         [
-          "Chưa công bố"
-        ],
-        [
-          "Chưa công bố"
+          "Edwin van der Sar"
         ]
       ],
-      "philo": "Thế lực đang lên tại UK League; sơ đồ và đội hình đầy đủ chưa xác nhận.",
-      "note": "Mùa 20: Jude Bellingham gia nhập từ MCTN. Bộ ba tiêu biểu Harry Kane, Michael Olise, Son Heung-min. Kane và Olise đều từng gắn bó MCTN."
+      "philo": "Kane lùi làm tường và chuyền mở, Son bó vào khoảng trống, Olise kéo giãn bên phải, Bellingham băng lên. Casemiro bảo vệ phòng tuyến, Bernardo điều phối/pressing. Đội hình ngoài bộ tứ đã xác nhận do trợ lý xây dựng.",
+      "note": "Mùa 20: Jude Bellingham gia nhập từ MCTN. Bộ ba tiêu biểu Harry Kane, Michael Olise, Son Heung-min. Kane và Olise đều từng gắn bó MCTN. Đội hình 4-2-3-1 là phác thảo mùa 20; ngoài Kane, Son, Olise, Jude, các cầu thủ còn lại chưa xác nhận canon.",
+      "lineupStatus": "Mùa 20 · 7 cầu thủ do trợ lý đề xuất"
     },
     {
       "name": "R9 XI",
       "league": "GT League",
       "rating": null,
-      "form": "Chưa công bố",
+      "form": "4-2-3-1",
       "rows": [
         [
           "Ronaldo Nazário"
         ],
         [
-          "Chưa công bố"
+          "Leroy Sané",
+          "Mesut Özil",
+          "Rodrygo"
         ],
         [
-          "Chưa công bố"
+          "Arturo Vidal",
+          "Fernandinho"
         ],
         [
-          "Chưa công bố"
+          "Alejandro Balde",
+          "Thiago Silva",
+          "Kim Min-jae",
+          "João Cancelo"
         ],
         [
-          "Chưa công bố"
+          "Emiliano Martínez"
         ]
       ],
-      "philo": "CLB thống trị GT League, giải đang được đầu tư mạnh nhưng mức cạnh tranh chưa bằng các giải hàng đầu.",
-      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu."
+      "philo": "Bóng phản công và bứt tốc, R9 xâm nhập vòng cấm với sự phục vụ của Özil, Sané và Rodrygo; hai tiền vệ tranh chấp Vidal–Fernandinho. Đây là đội hình đề xuất, không phải xác nhận lịch sử GT.",
+      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu. Ngoài Ronaldo Nazário, toàn bộ các tên và sơ đồ 4-2-3-1 do trợ lý đề xuất để lấp chỗ trống; chủ vũ trụ có quyền chỉnh sửa.",
+      "lineupStatus": "Mùa 20 · 10 cầu thủ do trợ lý đề xuất"
     }
   ],
   "hist": [
