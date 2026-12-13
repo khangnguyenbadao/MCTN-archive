@@ -3,7 +3,7 @@ const D={
     {
       "name": "MCTN",
       "league": "AE League",
-      "rating": 9.4,
+      "rating": 9.5,
       "form": "4-2-1-3",
       "rows": [
         [
@@ -29,7 +29,7 @@ const D={
         ]
       ],
       "philo": "Mùa 20: Essien tranh chấp và che chắn trước cặp trung vệ, Xabi Alonso điều tiết, Baggio tổ chức; Thuram có thể đá CB hoặc RB. Hàng công Ronaldinho – CR7 – Raphinha giữ nguyên.",
-      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình xuất phát mùa 20 xác nhận: Cucurella – Pepe – Thuram – Hakimi; Baresi là phương án xoay tua, giảm tải cho Euro cuối năm. Baresi giữ điểm prime 9,85/10; Baggio vẫn là đội trưởng. Đội hình mạnh nhất giai đoạn này được chủ CLB xác nhận qua IMG_0787.webp: Cucurella – Pepe – Baresi – Thuram, đạt mức đánh giá đỉnh cao prime 9,55/10 (mùa 19: 9,35/10); Baresi cần xoay tua để giữ sức cho Euro.",
+      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình xuất phát mùa 20 xác nhận: Cucurella – Pepe – Thuram – Hakimi; Baresi là phương án xoay tua, giảm tải cho Euro cuối năm. Baresi giữ điểm prime 9,85/10; Baggio vẫn là đội trưởng. Đội hình mạnh nhất giai đoạn này được chủ CLB xác nhận qua IMG_0787.webp: Cucurella – Pepe – Baresi – Thuram, đạt mức đánh giá đỉnh cao prime 9,55/10 (mùa 19: 9,35/10); Baresi cần xoay tua để giữ sức cho Euro. Điểm đánh giá Mùa 20 cập nhật: 9,50 với đội hình official; đội hình mạnh nhất có Baresi giữ 9,55.",
       "lineupStatus": "Mùa 20 · đội hình chính thức (theo ảnh IMG_0789.webp) · OVR 127",
       "variants": [
         {
@@ -144,7 +144,7 @@ const D={
     {
       "name": "Messi XI",
       "league": "AE League",
-      "rating": 9.6,
+      "rating": 9.45,
       "form": "4-2-1-3",
       "rows": [
         [
@@ -153,7 +153,7 @@ const D={
           "Yamal"
         ],
         [
-          "Florian Wirtz"
+          "Zico"
         ],
         [
           "Vieira",
@@ -169,14 +169,14 @@ const D={
           "Alisson"
         ]
       ],
-      "philo": "Messi vận hành số 9 ảo: lùi kết nối và mở khoảng trống cho Vinícius Jr. cùng Yamal xâm nhập. Wirtz chơi lệch nửa không gian, tăng cường những pha chạy không bóng.",
-      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League. Wirtz là lựa chọn bổ sung do trợ lý đề xuất cho vị trí hộ công, chưa được chủ vũ trụ xác nhận.",
-      "lineupStatus": "Mùa 20 · Wirtz do trợ lý đề xuất"
+      "philo": "Messi vận hành số 9 ảo: lùi kết nối và mở khoảng trống cho Vinícius Jr. cùng Yamal xâm nhập. Zico là hộ công sáng tạo, liên kết với Messi cùng trục Vieira – Rodri.",
+      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League. Mùa 20: Zico thay Florian Wirtz ở vị trí hộ công theo cập nhật của chủ vũ trụ.",
+      "lineupStatus": "Mùa 20 · Zico thay Wirtz theo cập nhật đội hình"
     },
     {
       "name": "Zidane XI",
       "league": "AE League",
-      "rating": 9.5,
+      "rating": 9.4,
       "form": "4-1-2-1-2",
       "rows": [
         [
@@ -235,13 +235,13 @@ const D={
         ]
       ],
       "philo": "Chuyển trạng thái nhanh; Henry lệch trái, Bergkamp kiến thiết, Hazard và Saka đột phá.",
-      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Vị trí thay thế chưa công bố. Bergkamp tiếp tục giữ vai trò số 10 như hồ sơ cũ; Caicedo là đề xuất thay Essien, chưa xác nhận.",
-      "lineupStatus": "Mùa 20 · Caicedo do trợ lý đề xuất"
+      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Moisés Caicedo được xác nhận thay Essien đá cặp với Declan Rice; Bergkamp tiếp tục giữ vai trò số 10.",
+      "lineupStatus": "Mùa 20 · Caicedo đá cặp Rice"
     },
     {
       "name": "Maldini XI",
       "league": "AE League",
-      "rating": 9.35,
+      "rating": 9.4,
       "form": "5-3-2",
       "rows": [
         [
@@ -270,7 +270,7 @@ const D={
     {
       "name": "Eusébio–Kempes XI",
       "league": "AE League",
-      "rating": 9.45,
+      "rating": 9.4,
       "form": "4-3-1-2",
       "rows": [
         [
@@ -367,7 +367,7 @@ const D={
     {
       "name": "Pelé XI",
       "league": "DK League",
-      "rating": 9.4,
+      "rating": 9.3,
       "form": "4-3-3",
       "rows": [
         [
@@ -431,7 +431,7 @@ const D={
     {
       "name": "Cruyff × Beckenbauer XI",
       "league": "HL League",
-      "rating": 9.65,
+      "rating": 9.55,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -462,7 +462,7 @@ const D={
     {
       "name": "Lewandowski XI",
       "league": "HL League",
-      "rating": 9.45,
+      "rating": 9.4,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -494,7 +494,7 @@ const D={
     {
       "name": "Rooney XI",
       "league": "UK League",
-      "rating": 9.4,
+      "rating": 9.25,
       "form": "4-3-3",
       "rows": [
         [
@@ -525,7 +525,7 @@ const D={
     {
       "name": "Kane XI",
       "league": "UK League",
-      "rating": 9.2,
+      "rating": 9.15,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -557,7 +557,7 @@ const D={
     {
       "name": "R9 XI",
       "league": "GT League",
-      "rating": 9,
+      "rating": 8.95,
       "form": "4-2-3-1",
       "rows": [
         [
