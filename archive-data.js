@@ -525,7 +525,7 @@ const D={
     {
       "name": "Kane XI",
       "league": "UK League",
-      "rating": null,
+      "rating": 9.2,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -551,13 +551,13 @@ const D={
         ]
       ],
       "philo": "Kane lùi làm tường và chuyền mở, Son bó vào khoảng trống, Olise kéo giãn bên phải, Bellingham băng lên. Casemiro bảo vệ phòng tuyến, Bernardo điều phối/pressing. Đội hình ngoài bộ tứ đã xác nhận do trợ lý xây dựng.",
-      "note": "Mùa 20: Jude Bellingham gia nhập từ MCTN. Bộ ba tiêu biểu Harry Kane, Michael Olise, Son Heung-min. Kane và Olise đều từng gắn bó MCTN. Đội hình 4-2-3-1 là phác thảo mùa 20; ngoài Kane, Son, Olise, Jude, các cầu thủ còn lại chưa xác nhận canon.",
+      "note": "Mùa 20: Jude Bellingham gia nhập từ MCTN. Bộ ba tiêu biểu Harry Kane, Michael Olise, Son Heung-min. Kane và Olise đều từng gắn bó MCTN. Đội hình 4-2-3-1 là phác thảo mùa 20; ngoài Kane, Son, Olise, Jude, các cầu thủ còn lại chưa xác nhận canon. Đánh giá sức mạnh tập thể mùa 20 được chủ vũ trụ đề xuất và thống nhất với trợ lý: 9,20/10; điểm đội hình chưa xác nhận toàn bộ nhân sự vẫn mang tính tham khảo.",
       "lineupStatus": "Mùa 20 · 7 cầu thủ do trợ lý đề xuất"
     },
     {
       "name": "R9 XI",
       "league": "GT League",
-      "rating": null,
+      "rating": 9,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -583,7 +583,7 @@ const D={
         ]
       ],
       "philo": "Bóng phản công và bứt tốc, R9 xâm nhập vòng cấm với sự phục vụ của Özil, Sané và Rodrygo; hai tiền vệ tranh chấp Vidal–Fernandinho. Đây là đội hình đề xuất, không phải xác nhận lịch sử GT.",
-      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu. Ngoài Ronaldo Nazário, toàn bộ các tên và sơ đồ 4-2-3-1 do trợ lý đề xuất để lấp chỗ trống; chủ vũ trụ có quyền chỉnh sửa.",
+      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu. Ngoài Ronaldo Nazário, toàn bộ các tên và sơ đồ 4-2-3-1 do trợ lý đề xuất để lấp chỗ trống; chủ vũ trụ có quyền chỉnh sửa. Đánh giá sức mạnh tập thể mùa 20 được chủ vũ trụ đề xuất và thống nhất với trợ lý: 9,00/10; điểm đội hình chưa xác nhận toàn bộ nhân sự vẫn mang tính tham khảo.",
       "lineupStatus": "Mùa 20 · 10 cầu thủ do trợ lý đề xuất"
     }
   ],
