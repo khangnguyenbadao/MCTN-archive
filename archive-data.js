@@ -29,21 +29,21 @@ const D={
         ]
       ],
       "philo": "Kiểm soát có mục đích, tấn công dọc, Baggio tự do sáng tạo; Hakimi và Raphinha tạo chiều sâu.",
-      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1."
+      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình 4-2-1-3 đang lưu là đội hình mùa 19, chưa xác nhận XI mùa 20."
     },
     {
-      "name": "Messi × R9 XI",
+      "name": "Messi XI",
       "league": "AE League",
       "rating": 9.6,
       "form": "4-2-1-3",
       "rows": [
         [
           "Vinícius Jr.",
-          "Ronaldo Nazário",
+          "Messi",
           "Yamal"
         ],
         [
-          "Messi"
+          "Chưa công bố"
         ],
         [
           "Vieira",
@@ -59,8 +59,8 @@ const D={
           "Alisson"
         ]
       ],
-      "philo": "Messi tự do kiến thiết, R9 kết thúc; hai cánh kéo giãn, Vieira – Rodri cân bằng.",
-      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp."
+      "philo": "Mùa 20: Messi đá số 9 ảo sau khi Ronaldo Nazário rời đội; đội hình mới chưa hoàn tất.",
+      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League."
     },
     {
       "name": "Zidane XI",
@@ -106,7 +106,7 @@ const D={
         ],
         [
           "Hazard",
-          "Bergkamp",
+          "Chưa công bố",
           "Saka"
         ],
         [
@@ -124,7 +124,7 @@ const D={
         ]
       ],
       "philo": "Chuyển trạng thái nhanh; Henry lệch trái, Bergkamp kiến thiết, Hazard và Saka đột phá.",
-      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp."
+      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Vị trí thay thế chưa công bố."
     },
     {
       "name": "Maldini XI",
@@ -187,7 +187,7 @@ const D={
       "note": "Hạng 4 mùa 18; hạng 3 AE mùa 19, bằng điểm MCTN; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết."
     },
     {
-      "name": "Shevchenko XI",
+      "name": "Kaká × Shevchenko XI",
       "league": "AE League",
       "rating": 9.4,
       "form": "4-3-2-1",
@@ -215,10 +215,10 @@ const D={
         ]
       ],
       "philo": "Controlled Verticality: kiểm soát để xuyên phá; hai nhạc trưởng hỗ trợ Shevchenko.",
-      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất."
+      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố."
     },
     {
-      "name": "Kaká XI",
+      "name": "Kaká XI (lịch sử)",
       "league": "AE Championship",
       "rating": 8.55,
       "form": "4-3-2-1",
@@ -246,7 +246,7 @@ const D={
         ]
       ],
       "philo": "Kaká là trung tâm sáng tạo và tăng tốc; Giroud làm tường, tuyến giữa giữ cân bằng.",
-      "note": "Thống trị Championship; thua Henry XI 2–3 sau hiệp phụ. Tương lai phải bán Kaká để cứu CLB, chưa rõ bến đỗ."
+      "note": "Thống trị Championship; thua Henry XI 2–3 sau hiệp phụ. Tương lai phải bán Kaká để cứu CLB, chưa rõ bến đỗ. Mùa 20: Kaká chuyển đến Kaká × Shevchenko XI. Hồ sơ này lưu đội hình cũ tại AE Championship."
     },
     {
       "name": "Pelé XI",
@@ -365,14 +365,14 @@ const D={
           "Gvardiol",
           "Stam",
           "Bastoni",
-          "Thuram"
+          "Chưa công bố"
         ],
         [
           "Čech"
         ]
       ],
       "philo": "Tuyển dụng theo hệ thống; pressing đồng bộ, khai thác half-space, thoát pressing bằng cặp trụ.",
-      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn)."
+      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn). Mùa 20: Lilian Thuram rời đội ngay sau chức vô địch C1 để gia nhập MCTN; nguyên nhân chưa xác định."
     },
     {
       "name": "Rooney XI",
@@ -404,6 +404,58 @@ const D={
       ],
       "philo": "Cường độ cao, Rooney lùi kết nối, Lampard băng lên; Kroos và Kimmich điều tiết.",
       "note": "Figo thay Joe Cole; Gordon từng thuộc MCTN. Dừng bước tứ kết C1 mùa 19 trước Maradona XI."
+    },
+    {
+      "name": "Kane XI",
+      "league": "UK League",
+      "rating": null,
+      "form": "Chưa công bố",
+      "rows": [
+        [
+          "Son Heung-min",
+          "Harry Kane",
+          "Michael Olise"
+        ],
+        [
+          "Jude Bellingham"
+        ],
+        [
+          "Chưa công bố"
+        ],
+        [
+          "Chưa công bố"
+        ],
+        [
+          "Chưa công bố"
+        ]
+      ],
+      "philo": "Thế lực đang lên tại UK League; sơ đồ và đội hình đầy đủ chưa xác nhận.",
+      "note": "Mùa 20: Jude Bellingham gia nhập từ MCTN. Bộ ba tiêu biểu Harry Kane, Michael Olise, Son Heung-min. Kane và Olise đều từng gắn bó MCTN."
+    },
+    {
+      "name": "R9 XI",
+      "league": "GT League",
+      "rating": null,
+      "form": "Chưa công bố",
+      "rows": [
+        [
+          "Ronaldo Nazário"
+        ],
+        [
+          "Chưa công bố"
+        ],
+        [
+          "Chưa công bố"
+        ],
+        [
+          "Chưa công bố"
+        ],
+        [
+          "Chưa công bố"
+        ]
+      ],
+      "philo": "CLB thống trị GT League, giải đang được đầu tư mạnh nhưng mức cạnh tranh chưa bằng các giải hàng đầu.",
+      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu."
     }
   ],
   "hist": [
@@ -1285,4 +1337,3 @@ const D={
     }
   ]
 };
-D.assets = MCTN_ASSETS;
