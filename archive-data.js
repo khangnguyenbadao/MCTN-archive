@@ -82,6 +82,29 @@ const D={
           ],
           "source": "Phương án người dùng nêu"
         }
+      ],
+      "season19Rows": [
+        [
+          "Ronaldinho",
+          "CR7",
+          "Raphinha"
+        ],
+        [
+          "Baggio"
+        ],
+        [
+          "Bruno G.",
+          "Xabi Alonso"
+        ],
+        [
+          "Cucurella",
+          "Pepe",
+          "Baresi",
+          "Hakimi"
+        ],
+        [
+          "Donnarumma"
+        ]
       ]
     },
     {
