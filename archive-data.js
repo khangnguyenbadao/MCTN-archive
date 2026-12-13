@@ -29,7 +29,7 @@ const D={
         ]
       ],
       "philo": "Mùa 20: Essien tranh chấp và che chắn trước cặp trung vệ, Xabi Alonso điều tiết, Baggio tổ chức; Thuram có thể đá CB hoặc RB. Hàng công Ronaldinho – CR7 – Raphinha giữ nguyên.",
-      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình xuất phát mùa 20 xác nhận: Cucurella – Pepe – Thuram – Hakimi; Baresi là phương án xoay tua, giảm tải cho Euro cuối năm. Baresi giữ điểm prime 9,85/10; Baggio vẫn là đội trưởng.",
+      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1. Mùa 20: Bruno Guimarães, Jude Bellingham và Pedri chia tay; CLB tổ chức tri ân. Chiêu mộ Michael Essien từ Henry XI (bất đồng thượng tầng) và Lilian Thuram từ Lewandowski XI (lý do ra đi chưa xác định). Đội hình xuất phát mùa 20 xác nhận: Cucurella – Pepe – Thuram – Hakimi; Baresi là phương án xoay tua, giảm tải cho Euro cuối năm. Baresi giữ điểm prime 9,85/10; Baggio vẫn là đội trưởng. Đội hình mạnh nhất giai đoạn này được chủ CLB xác nhận qua IMG_0787.webp: Cucurella – Pepe – Baresi – Thuram, đạt mức đánh giá đỉnh cao prime 9,55/10 (mùa 19: 9,35/10); Baresi cần xoay tua để giữ sức cho Euro.",
       "lineupStatus": "Mùa 20 · đội hình chính thức (theo ảnh IMG_0789.webp) · OVR 127",
       "variants": [
         {
@@ -109,7 +109,37 @@ const D={
       "officialLineupSeason": 20,
       "officialLineupImage": "IMG_0789.webp (đã xác nhận là ảnh official; chưa đăng tệp lên GitHub)",
       "baresiPrimeRating": 9.85,
-      "baresiStatus": "Baresi gắn bó từ khi MCTN chưa nổi bật; thủ lĩnh phòng ngự. Bước vào giai đoạn cuối sự nghiệp ở mùa 20, muốn giữ sức dự Euro cuối năm. Vẫn chấm theo prime 9,85/10. Chưa công bố kết quả Euro hoặc thời điểm giải nghệ."
+      "baresiStatus": "Baresi gắn bó từ khi MCTN chưa nổi bật; thủ lĩnh phòng ngự. Bước vào giai đoạn cuối sự nghiệp ở mùa 20, muốn giữ sức dự Euro cuối năm. Vẫn chấm theo prime 9,85/10. Chưa công bố kết quả Euro hoặc thời điểm giải nghệ.",
+      "peakStrengthSeason20": 9.55,
+      "strongestLineupSeason20": {
+        "source": "IMG_0787.webp",
+        "form": "4-2-1-3",
+        "rows": [
+          [
+            "Ronaldinho",
+            "CR7",
+            "Raphinha"
+          ],
+          [
+            "Baggio"
+          ],
+          [
+            "Essien",
+            "Xabi Alonso"
+          ],
+          [
+            "Cucurella",
+            "Pepe",
+            "Baresi",
+            "Thuram"
+          ],
+          [
+            "Donnarumma"
+          ]
+        ],
+        "rating": 9.55,
+        "status": "Đội hình mạnh nhất giai đoạn hiện tại theo chủ CLB; khác đội hình official IMG_0789.webp"
+      }
     },
     {
       "name": "Messi XI",
