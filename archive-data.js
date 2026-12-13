@@ -327,8 +327,11 @@ const D={
         ]
       ],
       "philo": "Hai nhạc trưởng Kaká và Rui Costa hỗ trợ Shevchenko trong 4-3-2-1; Seedorf, Redondo, Ballack giữ nhịp. Hagi chuyển sang phương án xoay tua trong bản đề xuất.",
-      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố. Đề xuất XI mùa 20: Kaká thay Hagi đá phía sau Shevchenko, Rui Costa giữ chỗ; chưa chốt canon đội hình.",
-      "lineupStatus": "Mùa 20 · đội hình đề xuất"
+      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố. Đề xuất XI mùa 20: Kaká thay Hagi đá phía sau Shevchenko, Rui Costa giữ chỗ; chưa chốt canon đội hình. Mùa 20: Gennaro Gattuso cũng gia nhập đội từ Kaká XI cũ, hội ngộ Kaká. Vị trí đá chính của Gattuso chưa được xác nhận; XI trước đó giữ dạng đề xuất.",
+      "lineupStatus": "Mùa 20 · đội hình đề xuất",
+      "squadAdditions": [
+        "Gattuso"
+      ]
     },
     {
       "name": "Kaká XI (lịch sử)",
@@ -359,7 +362,7 @@ const D={
         ]
       ],
       "philo": "Kaká là trung tâm sáng tạo và tăng tốc; Giroud làm tường, tuyến giữa giữ cân bằng.",
-      "note": "Thống trị Championship; thua Henry XI 2–3 sau hiệp phụ. Tương lai phải bán Kaká để cứu CLB, chưa rõ bến đỗ. Mùa 20: Kaká chuyển đến Kaká × Shevchenko XI. Hồ sơ này lưu đội hình cũ tại AE Championship."
+      "note": "Thống trị Championship; thua Henry XI 2–3 sau hiệp phụ. Tương lai phải bán Kaká để cứu CLB, chưa rõ bến đỗ. Mùa 20: Kaká chuyển đến Kaká × Shevchenko XI. Hồ sơ này lưu đội hình cũ tại AE Championship. Gennaro Gattuso cũng rời đội để gia nhập Kaká × Shevchenko XI cùng Kaká ở mùa 20."
     },
     {
       "name": "Pelé XI",
