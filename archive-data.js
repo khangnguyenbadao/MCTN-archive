@@ -29,7 +29,7 @@ const D={
         ]
       ],
       "philo": "Kiểm soát có mục đích, tấn công dọc, Baggio tự do sáng tạo; Hakimi và Raphinha tạo chiều sâu.",
-      "note": "Hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1."
+      "note": "Mùa 19: hạng 4 AE chung cuộc, bằng điểm Eusébio–Kempes XI; vô địch AE King’s Cup (3–2 trước Eusébio–Kempes XI); dừng bước vòng 1/8 C1."
     },
     {
       "name": "Messi × R9 XI",
@@ -60,7 +60,7 @@ const D={
         ]
       ],
       "philo": "Messi tự do kiến thiết, R9 kết thúc; hai cánh kéo giãn, Vieira – Rodri cân bằng.",
-      "note": "Á quân AE mùa này; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp."
+      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp."
     },
     {
       "name": "Zidane XI",
@@ -93,7 +93,7 @@ const D={
         ]
       ],
       "philo": "Kim cương kiểm soát trung lộ; Makélélé giữ trụ, hai hậu vệ biên tạo chiều rộng.",
-      "note": "Á quân AE và C1 mùa trước; dừng bước bán kết C1 mùa này trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố."
+      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố."
     },
     {
       "name": "Henry XI",
@@ -153,7 +153,7 @@ const D={
         ]
       ],
       "philo": "Iron Wall: khối phòng ngự năm người, trung tuyến quyết liệt và phản công nhanh.",
-      "note": "Vô địch AE mùa The Renaissance; thua MCTN 0–1 tại tứ kết cúp."
+      "note": "Vô địch AE mùa 19 — The Renaissance; thua MCTN 0–1 tại tứ kết cúp."
     },
     {
       "name": "Eusébio–Kempes XI",
@@ -184,7 +184,7 @@ const D={
         ]
       ],
       "philo": "Tấn công trực diện qua trung lộ, Laudrup cung cấp bóng cho hai tiền đạo; tiền vệ mạnh và kỹ thuật.",
-      "note": "Hạng 4 mùa trước; hạng 3 AE mùa này, bằng điểm MCTN; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết."
+      "note": "Hạng 4 mùa 18; hạng 3 AE mùa 19, bằng điểm MCTN; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết."
     },
     {
       "name": "Shevchenko XI",
@@ -310,7 +310,7 @@ const D={
         ]
       ],
       "philo": "Maradona định hướng tấn công; Iniesta và Vitinha đưa bóng qua tuyến, Rijkaard giữ trụ.",
-      "note": "Haaland từng thuộc MCTN; bán kết C1 mùa trước, vào chung kết C1 mùa này sau khi loại Cruyff trong hiệp phụ."
+      "note": "Haaland từng thuộc MCTN; bán kết C1 mùa 18, á quân C1 mùa 19 (thua Lewandowski XI 1–3; Haaland ghi bàn từ kiến tạo Maradona)."
     },
     {
       "name": "Cruyff × Beckenbauer XI",
@@ -341,7 +341,7 @@ const D={
         ]
       ],
       "philo": "Bóng đá tổng lực hiện đại, số 9 ảo và hoán đổi vị trí; pressing thu hồi bóng nhanh.",
-      "note": "ĐKVĐ C1; Cruyff giành QBV mùa trước."
+      "note": "Vô địch C1 mùa 18; Cruyff giành QBV mùa 18. Dừng bước bán kết C1 mùa 19 trước Maradona XI."
     },
     {
       "name": "Lewandowski XI",
@@ -372,7 +372,7 @@ const D={
         ]
       ],
       "philo": "Tuyển dụng theo hệ thống; pressing đồng bộ, khai thác half-space, thoát pressing bằng cặp trụ.",
-      "note": "Loại MCTN 6–4 ở vòng 1/8 C1, Lewandowski ghi 5 bàn."
+      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn)."
     },
     {
       "name": "Rooney XI",
@@ -403,7 +403,7 @@ const D={
         ]
       ],
       "philo": "Cường độ cao, Rooney lùi kết nối, Lampard băng lên; Kroos và Kimmich điều tiết.",
-      "note": "Figo thay Joe Cole; Gordon từng thuộc MCTN. Đi tiếp tại C1."
+      "note": "Figo thay Joe Cole; Gordon từng thuộc MCTN. Dừng bước tứ kết C1 mùa 19 trước Maradona XI."
     }
   ],
   "hist": [
