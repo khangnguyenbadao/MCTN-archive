@@ -148,7 +148,7 @@ const D={
     {
       "name": "Messi XI",
       "league": "AE League",
-      "rating": 9.45,
+      "rating": 9.5,
       "form": "4-2-1-3",
       "rows": [
         [
@@ -174,13 +174,13 @@ const D={
         ]
       ],
       "philo": "Messi vận hành số 9 ảo: lùi kết nối và mở khoảng trống cho Vinícius Jr. cùng Yamal xâm nhập. Zico là hộ công sáng tạo, liên kết với Messi cùng trục Vieira – Rodri.",
-      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League. Mùa 20: Zico thay Florian Wirtz ở vị trí hộ công theo cập nhật của chủ vũ trụ.",
+      "note": "Á quân AE mùa 19; dừng bước tứ kết C1, thua MCTN tổng 4–5 tại bán kết cúp. Đổi tên thành Messi XI mùa 20. HLV ghi nhận năng lực R9 nhưng đánh giá lối sống thiếu kỷ luật, phong độ thất thường; R9 chuyển tới đội thống trị GT League. Mùa 20: Zico thay Florian Wirtz ở vị trí hộ công theo cập nhật của chủ vũ trụ. Đánh giá sức mạnh mùa 21: 9,50/10. Mức điểm dành cho XI tham chiếu, chưa thay đổi nhân sự.",
       "lineupStatus": "Mùa 20 · Zico thay Wirtz theo cập nhật đội hình"
     },
     {
       "name": "Zidane XI",
       "league": "AE League",
-      "rating": 9.4,
+      "rating": 9.5,
       "form": "4-1-2-1-2",
       "rows": [
         [
@@ -208,12 +208,12 @@ const D={
         ]
       ],
       "philo": "Kim cương kiểm soát trung lộ; Makélélé giữ trụ, hai hậu vệ biên tạo chiều rộng.",
-      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố."
+      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố. Đánh giá sức mạnh mùa 21: 9,50/10."
     },
     {
       "name": "Henry XI",
       "league": "AE League",
-      "rating": 9.15,
+      "rating": 9,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -239,7 +239,7 @@ const D={
         ]
       ],
       "philo": "Chuyển trạng thái nhanh; Henry lệch trái, Bergkamp kiến thiết, Hazard và Saka đột phá.",
-      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Moisés Caicedo được xác nhận thay Essien đá cặp với Declan Rice; Bergkamp tiếp tục giữ vai trò số 10. Mùa 21: Sergio Ramos chuyển sang R9 XI; Pau Cubarsí được chiêu mộ để tái thiết hàng thủ bên cạnh Gabriel. Tài năng trẻ có khả năng triển khai bóng nhưng sẽ cần thời gian thay thế kinh nghiệm của Ramos.",
+      "note": "Loại Kaká XI và Zidane XI; dừng ở bán kết cúp. Mùa 20: Michael Essien chuyển tới MCTN sau bất đồng với giới thượng tầng. Moisés Caicedo được xác nhận thay Essien đá cặp với Declan Rice; Bergkamp tiếp tục giữ vai trò số 10. Mùa 21: Sergio Ramos chuyển sang R9 XI; Pau Cubarsí được chiêu mộ để tái thiết hàng thủ bên cạnh Gabriel. Tài năng trẻ có khả năng triển khai bóng nhưng sẽ cần thời gian thay thế kinh nghiệm của Ramos. Đánh giá sức mạnh mùa 21: 9,00/10.",
       "lineupStatus": "Mùa 21 · Cubarsí thay Sergio Ramos"
     },
     {
@@ -274,7 +274,7 @@ const D={
     {
       "name": "Eusébio–Kempes XI",
       "league": "AE League",
-      "rating": 9.4,
+      "rating": 9.35,
       "form": "4-3-1-2",
       "rows": [
         [
@@ -300,12 +300,12 @@ const D={
         ]
       ],
       "philo": "Tấn công trực diện qua trung lộ, Laudrup cung cấp bóng cho hai tiền đạo; tiền vệ mạnh và kỹ thuật.",
-      "note": "Hạng 4 mùa 18; hạng 3 AE mùa 19, bằng điểm MCTN; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết."
+      "note": "Hạng 4 mùa 18; hạng 3 AE mùa 19, bằng điểm MCTN; á quân AE King’s Cup, thua MCTN 2–3 ở chung kết. Đánh giá sức mạnh mùa 21: 9,35/10."
     },
     {
       "name": "Kaká × Shevchenko XI",
       "league": "AE League",
-      "rating": 9.4,
+      "rating": 9.35,
       "form": "4-3-2-1",
       "rows": [
         [
@@ -331,7 +331,7 @@ const D={
         ]
       ],
       "philo": "Hai nhạc trưởng Kaká và Rui Costa hỗ trợ Shevchenko trong 4-3-2-1; Seedorf, Redondo, Ballack giữ nhịp. Hagi chuyển sang phương án xoay tua trong bản đề xuất.",
-      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố. Đề xuất XI mùa 20: Kaká thay Hagi đá phía sau Shevchenko, Rui Costa giữ chỗ; chưa chốt canon đội hình. Mùa 20: Gennaro Gattuso cũng gia nhập đội từ Kaká XI cũ, hội ngộ Kaká. Vị trí đá chính của Gattuso chưa được xác nhận; XI trước đó giữ dạng đề xuất.",
+      "note": "Thành viên Big Nine; dừng ở tứ kết cúp. Đội hình và điểm là bản đề xuất. Mùa 20: Kaká gia nhập từ Kaká XI, CLB đổi tên thành Kaká × Shevchenko XI; đội hình xuất phát mới chưa được công bố. Đề xuất XI mùa 20: Kaká thay Hagi đá phía sau Shevchenko, Rui Costa giữ chỗ; chưa chốt canon đội hình. Mùa 20: Gennaro Gattuso cũng gia nhập đội từ Kaká XI cũ, hội ngộ Kaká. Vị trí đá chính của Gattuso chưa được xác nhận; XI trước đó giữ dạng đề xuất. Đánh giá sức mạnh mùa 21: 9,35/10.",
       "lineupStatus": "Mùa 20 · đội hình đề xuất",
       "squadAdditions": [
         "Gattuso"
@@ -403,7 +403,7 @@ const D={
     {
       "name": "Maradona XI",
       "league": "DK League",
-      "rating": 9.3,
+      "rating": 9.45,
       "form": "4-1-2-1-2",
       "rows": [
         [
@@ -431,7 +431,7 @@ const D={
         ]
       ],
       "philo": "Maradona định hướng tấn công; Iniesta và Vitinha đưa bóng qua tuyến, Rijkaard giữ trụ.",
-      "note": "Haaland từng thuộc MCTN; bán kết C1 mùa 18, á quân C1 mùa 19 (thua Lewandowski XI 1–3; Haaland ghi bàn từ kiến tạo Maradona). Mùa 20: á quân C1 lần thứ hai liên tiếp, thua MCTN 1–3. Mùa 21: Haaland cân nhắc tương lai ở CLB khác, chưa chuyển đội."
+      "note": "Haaland từng thuộc MCTN; bán kết C1 mùa 18, á quân C1 mùa 19 (thua Lewandowski XI 1–3; Haaland ghi bàn từ kiến tạo Maradona). Mùa 20: á quân C1 lần thứ hai liên tiếp, thua MCTN 1–3. Mùa 21: Haaland cân nhắc tương lai ở CLB khác, chưa chuyển đội. Đánh giá sức mạnh mùa 21: 9,45/10."
     },
     {
       "name": "Cruyff × Beckenbauer XI",
@@ -467,7 +467,7 @@ const D={
     {
       "name": "Lewandowski XI",
       "league": "HL League",
-      "rating": 9.4,
+      "rating": 9.35,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -493,13 +493,13 @@ const D={
         ]
       ],
       "philo": "Tuyển dụng theo hệ thống; pressing đồng bộ, khai thác half-space, thoát pressing bằng cặp trụ.",
-      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn). Mùa 20: Lilian Thuram rời đội ngay sau chức vô địch C1 để gia nhập MCTN; nguyên nhân chưa xác định. Benjamin Pavard được đề xuất thay Thuram ở RB, duy trì chất lượng phòng ngự; chưa xác nhận.",
+      "note": "Vô địch C1 và HL League mùa 19; Lewandowski giành QBV. Thắng Maradona XI 3–1 ở chung kết; từng loại MCTN 6–4 ở vòng 1/8 (Lewandowski ghi 5 bàn). Mùa 20: Lilian Thuram rời đội ngay sau chức vô địch C1 để gia nhập MCTN; nguyên nhân chưa xác định. Benjamin Pavard được đề xuất thay Thuram ở RB, duy trì chất lượng phòng ngự; chưa xác nhận. Đánh giá sức mạnh mùa 21: 9,35/10. Mức điểm áp dụng cho XI tham chiếu có Pavard, chưa xác nhận chuyển nhượng.",
       "lineupStatus": "Mùa 20 · Pavard do trợ lý đề xuất"
     },
     {
       "name": "Gullit–Totti XI",
       "league": "HL League",
-      "rating": 9.35,
+      "rating": 9.3,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -526,8 +526,8 @@ const D={
       ],
       "captain": "Ruud Gullit",
       "philo": "Totti là số 10 liên kết với Lukaku, Nico và Bale khai thác hai hành lang; Gullit box-to-box bên cạnh Cambiasso giữ nhịp và che chắn. Koeman phát động từ tuyến dưới, Campbell bổ sung sức mạnh và khả năng tranh chấp.",
-      "note": "Tân binh HL League mùa 21. Francesco Totti được chiêu mộ sau màn trình diễn rực sáng ở EURO 20 cùng tuyển Ý; Ruud Gullit gia nhập và nhận băng đội trưởng. Nico Williams đến từ Pelé XI. Người dùng xác nhận 9 vị trí; Sol Campbell và Iker Casillas cùng điểm 9,35/10 là đề xuất bổ sung.",
-      "lineupStatus": "Mùa 21 · 4-2-3-1 · Campbell, Casillas và điểm số đề xuất"
+      "note": "Tân binh HL League mùa 21. Francesco Totti được chiêu mộ sau màn trình diễn rực sáng ở EURO 20 cùng tuyển Ý; Ruud Gullit gia nhập và nhận băng đội trưởng. Nico Williams đến từ Pelé XI. Người dùng xác nhận 9 vị trí; Sol Campbell và Iker Casillas là đề xuất bổ sung. Điểm sức mạnh mùa 21 cập nhật 9,30/10.",
+      "lineupStatus": "Mùa 21 · 4-2-3-1 · Campbell, Casillas đề xuất"
     },
     {
       "name": "Rooney XI",
@@ -595,7 +595,7 @@ const D={
     {
       "name": "R9 XI",
       "league": "GT League",
-      "rating": 9.2,
+      "rating": 9.15,
       "form": "4-2-3-1",
       "rows": [
         [
@@ -621,7 +621,7 @@ const D={
         ]
       ],
       "philo": "4-2-3-1 đề xuất: R9 kết thúc các pha tấn công, Özil làm số 10; Pedri điều phối cùng Fernandinho, Sergio Ramos tăng kinh nghiệm và khả năng chỉ huy hàng thủ.",
-      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu. Ngoài Ronaldo Nazário, toàn bộ các tên và sơ đồ 4-2-3-1 do trợ lý đề xuất để lấp chỗ trống; chủ vũ trụ có quyền chỉnh sửa. Đánh giá sức mạnh tập thể mùa 20 được chủ vũ trụ đề xuất và thống nhất với trợ lý: 9,00/10; điểm đội hình chưa xác nhận toàn bộ nhân sự vẫn mang tính tham khảo. Mùa 20: R9 ghi 50 bàn tại GT League nhưng không giành Chiếc giày vàng vũ trụ. Mùa 21: chiêu mộ Sergio Ramos từ Henry XI và Pedri; đề xuất Pedri thay Vidal, Ramos thay Thiago Silva trong XI. Vidal và Thiago Silva chưa có thông tin rời đội; tạm coi là phương án xoay tua của đội hình đề xuất. Điểm 9,20 là dự kiến.",
+      "note": "Mùa 20: Ronaldo Nazário gia nhập từ Messi × R9 XI, mang tham vọng giành Champions League cho CLB chưa có nhiều thành tích châu Âu. Ngoài Ronaldo Nazário, toàn bộ các tên và sơ đồ 4-2-3-1 do trợ lý đề xuất để lấp chỗ trống; chủ vũ trụ có quyền chỉnh sửa. Đánh giá sức mạnh tập thể mùa 20 được chủ vũ trụ đề xuất và thống nhất với trợ lý: 9,00/10; điểm đội hình chưa xác nhận toàn bộ nhân sự vẫn mang tính tham khảo. Mùa 20: R9 ghi 50 bàn tại GT League nhưng không giành Chiếc giày vàng vũ trụ. Mùa 21: chiêu mộ Sergio Ramos từ Henry XI và Pedri; đề xuất Pedri thay Vidal, Ramos thay Thiago Silva trong XI. Vidal và Thiago Silva chưa có thông tin rời đội; tạm coi là phương án xoay tua của đội hình đề xuất. Điểm sức mạnh mùa 21 cập nhật 9,15/10.",
       "lineupStatus": "Mùa 21 · R9, Ramos, Pedri đã xác nhận; bố trí XI còn lại là đề xuất",
       "squadAdditions": [
         "Arturo Vidal",
