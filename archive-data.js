@@ -1372,7 +1372,8 @@ const D={
           "Buffon"
         ]
       ],
-      "philo": "Maldini đội trưởng",
+      "captain": "Baresi",
+      "philo": "Baresi đội trưởng",
       "note": ""
     },
     {
