@@ -208,7 +208,7 @@ const D={
         ]
       ],
       "philo": "Kim cương kiểm soát trung lộ; Makélélé giữ trụ, hai hậu vệ biên tạo chiều rộng.",
-      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố. Đánh giá sức mạnh mùa 21: 9,50/10."
+      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố. Đánh giá sức mạnh mùa 21: 9,50/10. Mùa 20: hạng 5 AE League, vô địch AE King’s Cup; không dự C1 mùa 21."
     },
     {
       "name": "Henry XI",
@@ -1713,7 +1713,7 @@ const D={
         ]
       ],
       "philo": "Kim cương kiểm soát trung lộ; Makélélé giữ trụ, hai hậu vệ biên tạo chiều rộng.",
-      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố."
+      "note": "Á quân AE và C1 mùa 18; dừng bước bán kết C1 mùa 19 trước Lewandowski XI. Hạng 7 AE sau vòng 28; hạng cuối mùa chưa công bố. Mùa 20: hạng 5 AE League, vô địch AE King’s Cup; không dự C1 mùa 21."
     },
     {
       "name": "Henry XI",
