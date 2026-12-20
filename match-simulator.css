@@ -1,0 +1,78 @@
+#simulator{--one:#ff9394;--two:#7cd8ed;max-width:1100px;margin:auto;font-variant-numeric:tabular-nums}
+#simulator [hidden]{display:none!important}
+#simulator :is(button,select,input){max-width:100%;min-width:0;cursor:pointer}
+#simulator :is(select,input){padding:9px 12px;border-radius:9px;border:1px solid #425462;background:#101b26;color:var(--text);width:100%;font-size:16px}
+#simulator :disabled{cursor:default;opacity:.8}
+#simulator label{display:grid;gap:5px;font-size:13px;font-weight:650;color:#becad4;min-width:0}
+#simulator .secondary{background:#1c2b39;color:#edf2f5;border:1px solid #405363}
+#simulator button:not(:disabled):hover{filter:brightness(1.15)}
+.smTop,.smTitle,.smRate,.smMeter>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.smTop{margin:0 0 16px;flex-wrap:wrap}
+.smTop h2,.smTitle h3{margin:0}
+.smFlag{font-size:11px;color:var(--green);border:1px solid #39594f;background:#122a28;padding:6px 12px;border-radius:22px;font-weight:800;letter-spacing:.12em}
+.smArena{isolation:isolate;position:relative;overflow:hidden;border:1px solid #49515b;border-radius:20px;padding:clamp(16px,3vw,36px);background:radial-gradient(ellipse at 0 0,#862540aa,transparent 63%),radial-gradient(ellipse at 100% 0,#186783aa,transparent 63%),linear-gradient(120deg,#231724,#0b1721)}
+.smArena:before,.smArena:after{content:"";position:absolute;pointer-events:none;z-index:-1;left:50%;top:36%;transform:translate(-50%,-50%);opacity:.065}
+.smArena:before{height:165px;width:165px;border:2px solid white;border-radius:100%}
+.smArena:after{height:200%;border-left:2px solid white}
+.smDuel{display:grid;grid-template-columns:minmax(0,1fr) 23% minmax(0,1fr);align-items:center;text-align:center;gap:8px}
+.smCenter{grid-area:1/2;display:grid;gap:5px;justify-items:center}
+.smCenter small{font-size:11px;letter-spacing:.08em;color:var(--gold);font-weight:750}
+#smScore{font-size:clamp(26px,5vw,58px);letter-spacing:-.045em;line-height:1.15;white-space:nowrap}
+#smSwap{background:transparent;border:none;color:#c5d2dc;font-size:13px;padding:4px 6px}
+#simulator .smSide label{color:var(--one);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+#simulator .smSide:nth-child(2) label{color:var(--two)}
+#simulator .smSide select{background:#0c111884;font-size:clamp(16px,2vw,22px);font-weight:800;margin:9px 0;text-align:center;border-color:#ffffff35;padding:10px 5px}
+#simulator option{color:white;background:#13202a}
+.smSide b{color:var(--gold)}
+.smSetup,.smActions{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.smSetup label{width:240px}
+.smActions{margin:14px 0;gap:8px}
+#simulator .smActions .btn{flex:1 1 auto;min-height:48px}
+#simulator #smSpeed{width:auto}
+#smInfo{color:#bfcdd8;font-size:14px;text-align:center}
+.smPlans,.smCols,.smCompare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.smPlans label:first-child span,.smMeter strong:first-child,.smOdds div:first-child strong{color:var(--one)}
+.smPlans label:last-child span,.smMeter strong:last-child,.smOdds div:last-child strong{color:var(--two)}
+.smPanel{background:linear-gradient(130deg,#172431,#111b25);border:1px solid var(--line);border-radius:15px;padding:clamp(14px,2vw,24px);min-width:0;margin:14px 0 0}
+.smCols>.smPanel{margin:0}
+.smPanel summary{cursor:pointer;font-weight:750;color:var(--green)}
+.smPanel p{margin:9px 0;color:#c6d2db;line-height:1.5;font-size:14px}
+.smCompare{grid-template-columns:1fr 1.1fr 1fr;gap:24px}
+.smBars{grid-area:1/2}
+.smMeter{margin-bottom:12px;font-size:14px}
+.smTrack{display:flex;height:6px;background:var(--two);border-radius:8px;overflow:hidden;margin:6px 0 12px}
+.smTrack i{display:block;background:var(--one)}
+.smTrack i:nth-child(2){background:#8697a7}
+.smTrack i:nth-child(3){background:var(--two)}
+.smOdds,.smFreq{display:flex;justify-content:space-between;text-align:center;gap:6px;margin:14px 0}
+.smOdds>div,.smFreq>div{flex:1;overflow-wrap:anywhere}
+.smOdds strong,.smFreq small,.smOdds small,.smLine small{display:block}
+.smOdds strong{font-size:clamp(21px,3vw,32px)}
+.smFreq>div{padding:10px 2px;background:#ffffff08;border-radius:8px}
+.smRate,.smLine{padding:9px 0;border-bottom:1px solid #ffffff12;font-size:14px}
+.smLine{display:grid;grid-template-columns:35px 1fr;gap:6px}
+.smLog{max-height:255px;overflow:auto}
+.smGoal,.smGoal small{color:var(--gold);font-weight:700}
+#smForm .btn{margin-top:14px}
+#smTeams svg{max-height:450px}
+@media(max-width:760px){
+.smCompare,.smCols{grid-template-columns:1fr;gap:12px}
+.smBars{grid-area:auto}
+.smCompare article:first-child{border-bottom:1px solid var(--line);padding-bottom:10px}
+.smSetup label{flex:1 1 140px}
+.smActions,.smSetup{gap:7px}
+#simulator .smActions .btn{flex:1 1 42%;font-size:14px;padding:9px}
+.smArena{padding:14px 9px}
+.smDuel{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
+.smCenter{grid-area:2/1/3/3;display:flex;align-items:center;justify-content:center;gap:14px}
+.smArena:before{display:none}
+#simulator .smSide select{font-size:15px}
+.smSide,.smOdds,.smFreq,.smTitle small{font-size:13px}
+.smPlans{gap:8px}
+#simulator .smPlans label{align-content:space-between}
+#simulator .smPlans select{padding:9px 4px;font-size:15px}
+.smTitle{flex-wrap:wrap}
+.smLog{max-height:200px}
+}
+
+.smFull{display:none}@media(max-width:760px){.smFull{display:block;color:var(--text);font-weight:700;min-height:3.3em}.smSide{align-self:start}}
