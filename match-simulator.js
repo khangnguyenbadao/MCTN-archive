@@ -194,7 +194,7 @@ function render(){
  const stats=[meter('Kiểm soát',pos+'%',100-pos+'%',pos,100-pos),...[['shots','Cú sút'],['target','Trúng đích'],['xg','xG']].map(([k,t])=>{
  const [a,b]=st.map(s=>s[k]);return meter(t,k==='xg'?fmt(a):a,k==='xg'?fmt(b):b,a,b)
  })].join('')
- const log=m.log.slice().reverse().map(([min,i,type,msg,res])=>`<div class="smLine ${type==='goal'?'smGoal':''}"><b>${min}′</b><div><small>${esc(m.pair[i].name)} · ${{goal:'BÀN THẮNG',save:'Cứu thua',plan:'Chiến thuật',miss:'Dứt điểm'}[type]} ${res||''}</small>${esc(msg)}</div></div>`).join('')
+ const log=m.log.slice().reverse().map(([min,i,type,msg,res])=>`<div class="smLine ${type==='goal'?'smGoal':''}"><b>${min}′</b><div><small>${esc(m.pair[i].name)} · ${{goal:'BÀN THẮNG',save:'Cú sút bị cản',plan:'Chiến thuật',miss:'Dứt điểm'}[type]} ${res||''}</small>${esc(msg)}</div></div>`).join('')
  let awards=''
  if(done){
  const players=m.pair.map((t,i)=>t.players.map((p,k)=>({name:p.name,team:t.name,rate:Math.min(10,st[i].ratings[k]+((p.back||p.keeper)&&!st[1-i].goals ? 0.65:0))})).sort((a,b)=>b.rate-a.rate))
