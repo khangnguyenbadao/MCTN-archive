@@ -14,7 +14,7 @@ const profiles={
 'Kaká × Shevchenko XI':[.10,.06,2,'Gattuso thu hồi bóng để Kaká tăng tốc. Shevchenko canh khoảng trống giữa hai trung vệ.'],
 'Pelé XI':[.18,.01,1,'Garrincha giữ chiều rộng để Pelé và Rivaldo phối hợp trong hành lang trái.'],
 'Maradona XI':[.16,.04,1,'Maradona điều phối sau cặp Romário và Haaland. Rijkaard phải bảo vệ khoảng trống sau lưng.'],
-'Cruyff × Beckenbauer XI':[.09,.08,3,'Cruyff kéo trung vệ ra khỏi vị trí, Salah và Neymar cắt vào từ hai biên.'],
+'Cruyff × Beckenbauer XI':[.09,.08,3,'Cruyff kéo trung vệ ra khỏi vị trí, Nedvěd bó vào sút xa, Salah chạy chéo từ phải.'],
 'Lewandowski XI':[.08,.01,3,'Ribéry và Robben bó vào. Müller khai thác bóng hai quanh Lewandowski.'],
 'Gullit–Totti XI':[.08,.04,0,'Gullit băng lên từ tuyến hai, Totti tìm Lukaku hoặc đổi cánh cho Bale.'],
 'Rooney XI':[.08,.03,3,'Rooney lùi làm tường cho Lampard băng lên. Kroos có thể chuyển hướng sang Figo.'],
@@ -23,11 +23,11 @@ const profiles={
 }
 const list=clubs.filter(t=>t.rows?.flat().length===11&&!/lịch sử/i.test(t.name))
 const form={'Messi XI':28,'MCTN':25,'Zidane XI':23,'Maldini XI':20,'Kaká × Shevchenko XI':19,'Eusébio–Kempes XI':18,'Henry XI':15}
-function side(index,plan,peak=false,vsDrogba=false,leftWing="Gordon"){
+function side(index,plan,peak=false,leftWing="Gordon"){
  let t=list[index],p=profiles[t.name]||[0,0,0,t.philo]
  let has=peak&&t.name==='MCTN'&&t.strongestLineupSeason20
  let rating=has?has.rating:t.rating,rows=has?has.rows:t.rows
- if(vsDrogba&&t.name==='Cruyff × Beckenbauer XI'){rows=rows.map(row=>row.map(v=>v==='Neymar'?'Cánh trái HL':v));p=[...p.slice(0,3),'Cruyff lùi sâu, Salah xâm nhập. Vị trí cánh trái chờ chốt sau khi Neymar ra đi.']}
+
 
  if(t.name==='Rooney XI'&&leftWing==='Kvaratskhelia'){rows=rows.map(r=>r.map(n=>n==='Gordon'?leftWing:n));p=[...p.slice(0,3),'Kvaratskhelia cắt từ trái vào giữa để bật tường với Rooney.']}
  const names=rows.flat(),front=rows[0],def=rows.at(-2),pts=form[t.name]
@@ -35,7 +35,7 @@ function side(index,plan,peak=false,vsDrogba=false,leftWing="Gordon"){
  const striker=front.includes(name),back=def.includes(name),keeper=i===10
  let finish=/^(CR7|Messi|Ronaldo Nazário|Henry|Lewandowski|Haaland|Romário|Harry Kane|Shevchenko|Van Basten|Pelé|Eusébio|Romelu Lukaku)$/.test(name)
  let creator=/^(Baggio|Zidane|Kaká|Ronaldinho|Michael Laudrup|Maradona|Messi|Zico|Figo|Mesut Özil|Francesco Totti|De Bruyne|Cruyff|Bergkamp|Modrić|Rui Costa)$/.test(name)
- let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|George Best|Olise|Rodrygo|Son Heung/.test(name)
+ let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Nedvěd|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|George Best|Olise|Rodrygo|Son Heung/.test(name)
  let target=/CR7|Haaland|Kane|Lukaku|Lewandowski|Van Basten|Gullit/.test(name)
  return {name,back,keeper,target,finish,creator,wing,shoot:keeper?0:back ? 0.38:finish?6:wing?3.4:striker?3.6:creator?2.6:rows[1].includes(name)?2:1,pass:keeper ? 0.08:creator?5:wing?3:back?1:striker?1.3:2}
  })
@@ -150,7 +150,7 @@ root.innerHTML=`
 <p>Mỗi phút có một lần tranh quyền kiểm soát. Sức mạnh tuyến giữa và lối chơi ảnh hưởng thời lượng giữ bóng. Chênh lệch công – thủ, phong độ và sân nhà tác động số cú sút cùng xG (xác suất ghi bàn của từng cơ hội). Pressing cao hao sức sau phút 55. Điểm cầu thủ dựa trên các tình huống mô phỏng.</p>
 <p>Mỗi lần dự đoán chạy lại 1.000 trận độc lập trong 90 phút. Tần suất có thể dao động. Chưa tính hiệp phụ, luân lưu, thẻ, thay người hoặc chấn thương. Kết quả thử và tỷ số nhập tay chỉ được lưu trong trình duyệt khi bạn chọn lưu. Không thay đổi BXH hay lịch sử chính thức.</p></details>`
 const field=()=>find('Field').value==='1'
-const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1',E.list[ids[1-i]].name==='Drogba x Neymar XI',find('LW').value))
+const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1',find('LW').value))
 function initPlan(i){find('Plan'+i).innerHTML=opts(E.plans,E.side(ids[i]).natural)}
 function meter(title,left,right,a,b){
  const ratio=(a+b)?100*a/(a+b):50
@@ -265,5 +265,5 @@ window.addEventListener('hashchange',()=>{if(timer&&location.hash!=='#simulator'
 document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)pause()})
 reset();history()
 }
-mount(simulatorModel([...D.clubs.map(t=>t.name==='Kane XI'?D.kane22:t),D.drogba]),document.getElementById('simulator'))
+mount(simulatorModel([...D.clubs.map(t=>t.name==='Kane XI'?D.kane22:t.name==='Cruyff × Beckenbauer XI'?D.cruyff22:t),D.drogba]),document.getElementById('simulator'))
 })()
