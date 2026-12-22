@@ -18,7 +18,7 @@ const profiles={
 'Lewandowski XI':[.08,.01,3,'Ribéry và Robben bó vào. Müller khai thác bóng hai quanh Lewandowski.'],
 'Gullit–Totti XI':[.08,.04,0,'Gullit băng lên từ tuyến hai, Totti tìm Lukaku hoặc đổi cánh cho Bale.'],
 'Rooney XI':[.08,.03,3,'Rooney lùi làm tường cho Lampard băng lên. Kroos có thể chuyển hướng sang Figo.'],
-'Kane XI':[.12,.01,2,'Kane kéo trung vệ theo mình, Son chạy chéo vào khoảng trống.'],
+'Kane XI':[.12,.01,2,'Kane lùi sâu, George Best đi bóng từ phải vào trong, Son băng xuống cột xa.'],
 'R9 XI':[.2,.02,2,'Pedri và Özil tìm đường đưa Ronaldo Nazário vào thế đối mặt.']
 }
 const list=clubs.filter(t=>t.rows?.flat().length===11&&!/lịch sử/i.test(t.name))
@@ -28,14 +28,14 @@ function side(index,plan,peak=false,vsDrogba=false,leftWing="Gordon"){
  let has=peak&&t.name==='MCTN'&&t.strongestLineupSeason20
  let rating=has?has.rating:t.rating,rows=has?has.rows:t.rows
  if(vsDrogba&&t.name==='Cruyff × Beckenbauer XI'){rows=rows.map(row=>row.map(v=>v==='Neymar'?'Cánh trái HL':v));p=[...p.slice(0,3),'Cruyff lùi sâu, Salah xâm nhập. Vị trí cánh trái chờ chốt sau khi Neymar ra đi.']}
- if(vsDrogba&&t.name==='Kane XI'){rows=rows.map(row=>row.map(v=>v==='Michael Olise'?'RW chờ chốt':v));p=[...p.slice(0,3),'Kane lùi sâu, Son chạy cắt vào trong.']}
+
  if(t.name==='Rooney XI'&&leftWing==='Kvaratskhelia'){rows=rows.map(r=>r.map(n=>n==='Gordon'?leftWing:n));p=[...p.slice(0,3),'Kvaratskhelia cắt từ trái vào giữa để bật tường với Rooney.']}
  const names=rows.flat(),front=rows[0],def=rows.at(-2),pts=form[t.name]
  const players=names.map((name,i)=>{
  const striker=front.includes(name),back=def.includes(name),keeper=i===10
  let finish=/^(CR7|Messi|Ronaldo Nazário|Henry|Lewandowski|Haaland|Romário|Harry Kane|Shevchenko|Van Basten|Pelé|Eusébio|Romelu Lukaku)$/.test(name)
  let creator=/^(Baggio|Zidane|Kaká|Ronaldinho|Michael Laudrup|Maradona|Messi|Zico|Figo|Mesut Özil|Francesco Totti|De Bruyne|Cruyff|Bergkamp|Modrić|Rui Costa)$/.test(name)
- let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|Olise|Rodrygo|Son Heung/.test(name)
+ let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|George Best|Olise|Rodrygo|Son Heung/.test(name)
  let target=/CR7|Haaland|Kane|Lukaku|Lewandowski|Van Basten|Gullit/.test(name)
  return {name,back,keeper,target,finish,creator,wing,shoot:keeper?0:back ? 0.38:finish?6:wing?3.4:striker?3.6:creator?2.6:rows[1].includes(name)?2:1,pass:keeper ? 0.08:creator?5:wing?3:back?1:striker?1.3:2}
  })
@@ -265,5 +265,5 @@ window.addEventListener('hashchange',()=>{if(timer&&location.hash!=='#simulator'
 document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)pause()})
 reset();history()
 }
-mount(simulatorModel([...D.clubs,D.drogba]),document.getElementById('simulator'))
+mount(simulatorModel([...D.clubs.map(t=>t.name==='Kane XI'?D.kane22:t),D.drogba]),document.getElementById('simulator'))
 })()
