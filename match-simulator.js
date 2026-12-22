@@ -4,6 +4,7 @@
 function simulatorModel(clubs,random=Math.random){
 const plans=['Cân bằng','Kiểm soát','Phản công','Gây áp lực cao','Phòng ngự thấp']
 const profiles={
+'Drogba XI':[.12,.03,2,'Drogba làm tường, Neymar cắt vào từ biên trái.'],
 'MCTN':[.08,.02,0,'Baggio nhận bóng giữa hai tuyến, Raphinha kéo giãn cánh phải để CR7 xâm nhập vòng cấm.'],
 'Messi XI':[.14,.05,1,'Messi lùi nhận bóng, nhường đường cho Vinícius Jr. và Yamal cắt vào.'],
 'Zidane XI':[.04,.16,1,'Modrić và Zidane tạo quân số vượt trội ở giữa sân. Hai biên cần hậu vệ dâng cao.'],
@@ -22,10 +23,11 @@ const profiles={
 }
 const list=clubs.filter(t=>t.rows?.flat().length===11&&!/lịch sử/i.test(t.name))
 const form={'Messi XI':28,'MCTN':25,'Zidane XI':23,'Maldini XI':20,'Kaká × Shevchenko XI':19,'Eusébio–Kempes XI':18,'Henry XI':15}
-function side(index,plan,peak=false){
+function side(index,plan,peak=false,vsDrogba=false){
  let t=list[index],p=profiles[t.name]||[0,0,0,t.philo]
  let has=peak&&t.name==='MCTN'&&t.strongestLineupSeason20
  let rating=has?has.rating:t.rating,rows=has?has.rows:t.rows
+ if(vsDrogba&&t.name==='Cruyff × Beckenbauer XI'){rows=rows.map(row=>row.map(v=>v==='Neymar'?'Cánh trái HL':v));p=[...p.slice(0,3),'Cruyff lùi sâu, Salah xâm nhập. Vị trí cánh trái chờ chốt sau khi Neymar ra đi.']}
  const names=rows.flat(),front=rows[0],def=rows.at(-2),pts=form[t.name]
  const players=names.map((name,i)=>{
  const striker=front.includes(name),back=def.includes(name),keeper=i===10
@@ -146,7 +148,7 @@ root.innerHTML=`
 <p>Mỗi phút có một lần tranh quyền kiểm soát. Sức mạnh tuyến giữa và lối chơi ảnh hưởng thời lượng giữ bóng. Chênh lệch công – thủ, phong độ và sân nhà tác động số cú sút cùng xG (xác suất ghi bàn của từng cơ hội). Pressing cao hao sức sau phút 55. Điểm cầu thủ dựa trên các tình huống mô phỏng.</p>
 <p>Mỗi lần dự đoán chạy lại 1.000 trận độc lập trong 90 phút. Tần suất có thể dao động. Chưa tính hiệp phụ, luân lưu, thẻ, thay người hoặc chấn thương. Kết quả thử và tỷ số nhập tay chỉ được lưu trong trình duyệt khi bạn chọn lưu. Không thay đổi BXH hay lịch sử chính thức.</p></details>`
 const field=()=>find('Field').value==='1'
-const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1'))
+const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1',E.list[ids[1-i]].name==='Drogba XI'))
 function initPlan(i){find('Plan'+i).innerHTML=opts(E.plans,E.side(ids[i]).natural)}
 function meter(title,left,right,a,b){
  const ratio=(a+b)?100*a/(a+b):50
@@ -261,5 +263,5 @@ window.addEventListener('hashchange',()=>{if(timer&&location.hash!=='#simulator'
 document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)pause()})
 reset();history()
 }
-mount(simulatorModel(D.clubs),document.getElementById('simulator'))
+mount(simulatorModel([...D.clubs,D.drogba]),document.getElementById('simulator'))
 })()
