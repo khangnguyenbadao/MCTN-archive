@@ -23,18 +23,19 @@ const profiles={
 }
 const list=clubs.filter(t=>t.rows?.flat().length===11&&!/lịch sử/i.test(t.name))
 const form={'Messi XI':28,'MCTN':25,'Zidane XI':23,'Maldini XI':20,'Kaká × Shevchenko XI':19,'Eusébio–Kempes XI':18,'Henry XI':15}
-function side(index,plan,peak=false,vsDrogba=false){
+function side(index,plan,peak=false,vsDrogba=false,leftWing="Gordon"){
  let t=list[index],p=profiles[t.name]||[0,0,0,t.philo]
  let has=peak&&t.name==='MCTN'&&t.strongestLineupSeason20
  let rating=has?has.rating:t.rating,rows=has?has.rows:t.rows
  if(vsDrogba&&t.name==='Cruyff × Beckenbauer XI'){rows=rows.map(row=>row.map(v=>v==='Neymar'?'Cánh trái HL':v));p=[...p.slice(0,3),'Cruyff lùi sâu, Salah xâm nhập. Vị trí cánh trái chờ chốt sau khi Neymar ra đi.']}
  if(vsDrogba&&t.name==='Kane XI'){rows=rows.map(row=>row.map(v=>v==='Michael Olise'?'RW chờ chốt':v));p=[...p.slice(0,3),'Kane lùi sâu, Son chạy cắt vào trong.']}
+ if(t.name==='Rooney XI'&&leftWing==='Kvaratskhelia'){rows=rows.map(r=>r.map(n=>n==='Gordon'?leftWing:n));p=[...p.slice(0,3),'Kvaratskhelia cắt từ trái vào giữa để bật tường với Rooney.']}
  const names=rows.flat(),front=rows[0],def=rows.at(-2),pts=form[t.name]
  const players=names.map((name,i)=>{
  const striker=front.includes(name),back=def.includes(name),keeper=i===10
  let finish=/^(CR7|Messi|Ronaldo Nazário|Henry|Lewandowski|Haaland|Romário|Harry Kane|Shevchenko|Van Basten|Pelé|Eusébio|Romelu Lukaku)$/.test(name)
  let creator=/^(Baggio|Zidane|Kaká|Ronaldinho|Michael Laudrup|Maradona|Messi|Zico|Figo|Mesut Özil|Francesco Totti|De Bruyne|Cruyff|Bergkamp|Modrić|Rui Costa)$/.test(name)
- let wing=/Raphinha|Yamal|Salah|Neymar|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|Olise|Rodrygo|Son Heung/.test(name)
+ let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|Olise|Rodrygo|Son Heung/.test(name)
  let target=/CR7|Haaland|Kane|Lukaku|Lewandowski|Van Basten|Gullit/.test(name)
  return {name,back,keeper,target,finish,creator,wing,shoot:keeper?0:back ? 0.38:finish?6:wing?3.4:striker?3.6:creator?2.6:rows[1].includes(name)?2:1,pass:keeper ? 0.08:creator?5:wing?3:back?1:striker?1.3:2}
  })
@@ -133,7 +134,7 @@ root.innerHTML=`
 <div class="smCenter"><small id="smTime">TRƯỚC TRẬN</small><strong id="smScore" aria-live="polite">VS</strong><button type="button" id="smSwap" aria-label="Đổi vị trí hai đội">⇄ Đổi bên</button></div></div>
 <div class="smSetup">
 <label>Sân đấu<select id="smField"><option value="0">Trung lập</option><option value="1">Sân nhà đội 1</option></select></label>
-<label id="smVariant">Hàng thủ MCTN<select id="smPeak"><option value="0">Thuram – Hakimi · 9,50</option><option value="1">Baresi – Thuram · 9,55</option></select></label>
+<label id="smLWBox">Cánh trái Rooney XI<select id="smLW"><option>Gordon</option><option>Kvaratskhelia</option></select></label><label id="smVariant">Hàng thủ MCTN<select id="smPeak"><option value="0">Thuram – Hakimi · 9,50</option><option value="1">Baresi – Thuram · 9,55</option></select></label>
 </div></div>
 <div class="smActions" id="smActions">${button('Quick','⚡ Mô phỏng nhanh',true)}${button('Live','▶ Trực tiếp')}${button('Forecast','Dự đoán 1.000 trận')}${button('Manual','Nhập từ FC Mobile')}</div>
 <div class="smActions" id="smControls" hidden>${button('Pause','Tạm dừng',true)}<select id="smSpeed" aria-label="Tốc độ trực tiếp"><option value="900">×1</option><option value="450" selected>×2</option><option value="150">×6</option></select>${button('End','Đến hết trận')}${button('Stop','Bỏ trận thử')}</div>
@@ -149,7 +150,7 @@ root.innerHTML=`
 <p>Mỗi phút có một lần tranh quyền kiểm soát. Sức mạnh tuyến giữa và lối chơi ảnh hưởng thời lượng giữ bóng. Chênh lệch công – thủ, phong độ và sân nhà tác động số cú sút cùng xG (xác suất ghi bàn của từng cơ hội). Pressing cao hao sức sau phút 55. Điểm cầu thủ dựa trên các tình huống mô phỏng.</p>
 <p>Mỗi lần dự đoán chạy lại 1.000 trận độc lập trong 90 phút. Tần suất có thể dao động. Chưa tính hiệp phụ, luân lưu, thẻ, thay người hoặc chấn thương. Kết quả thử và tỷ số nhập tay chỉ được lưu trong trình duyệt khi bạn chọn lưu. Không thay đổi BXH hay lịch sử chính thức.</p></details>`
 const field=()=>find('Field').value==='1'
-const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1',E.list[ids[1-i]].name==='Drogba x Neymar XI'))
+const pair=()=>ids.map((v,i)=>E.side(v,+find('Plan'+i).value,find('Peak').value==='1',E.list[ids[1-i]].name==='Drogba x Neymar XI',find('LW').value))
 function initPlan(i){find('Plan'+i).innerHTML=opts(E.plans,E.side(ids[i]).natural)}
 function meter(title,left,right,a,b){
  const ratio=(a+b)?100*a/(a+b):50
@@ -157,7 +158,7 @@ function meter(title,left,right,a,b){
 }
 function review(){
 const p=pair()
-find('Variant').hidden=!p.some(t=>t.name==='MCTN')
+find('LWBox').hidden=!p.some(t=>t.name==='Rooney XI');find('Variant').hidden=!p.some(t=>t.name==='MCTN')
 sides.forEach(i=>{
  let t=p[i]
  find('Team'+i).value=ids[i]
@@ -253,7 +254,7 @@ sides.forEach(i=>{
  }
 })
 find('Swap').onclick=()=>{const a=sides.map(i=>find('Plan'+i).value);ids.reverse();sides.forEach(i=>{find('Plan'+i).value=a[1-i]});reset()}
-find('Peak').onchange=find('Field').onchange=reset
+find('LW').onchange=find('Peak').onchange=find('Field').onchange=reset
 find('Quick').onclick=()=>play(false);find('Live').onclick=()=>play(true);find('Forecast').onclick=predict
 find('Manual').onclick=manual;find('Keep').onclick=keep
 find('Pause').onclick=()=>timer?pause():run()
