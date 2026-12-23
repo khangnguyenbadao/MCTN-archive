@@ -134,7 +134,7 @@ root.innerHTML=`
 <div class="smCenter"><small id="smTime">TRƯỚC TRẬN</small><strong id="smScore" aria-live="polite">VS</strong><button type="button" id="smSwap" aria-label="Đổi vị trí hai đội">⇄ Đổi bên</button></div></div>
 <div class="smSetup">
 <label>Sân đấu<select id="smField"><option value="0">Trung lập</option><option value="1">Sân nhà đội 1</option></select></label>
-<label id="smLWBox">Cánh trái Rooney XI<select id="smLW"><option>Gordon</option><option>Kvaratskhelia</option></select></label><label id="smVariant">Hàng thủ MCTN<select id="smPeak"><option value="0">Thuram – Hakimi · 9,50</option><option value="1">Baresi – Thuram · 9,55</option></select></label>
+<label id="smLWBox">Cánh trái Rooney XI<select id="smLW"><option>Gordon</option><option>Kvaratskhelia</option></select></label><label id="smVariant">Hàng thủ MCTN<select id="smPeak"><option value="0">Thuram – Hakimi · ${fmt(D.ratings22.MCTN)}</option><option value="1">Mùa 20 · Baresi – Thuram · 9,55</option></select></label>
 </div></div>
 <div class="smActions" id="smActions">${button('Quick','⚡ Mô phỏng nhanh',true)}${button('Live','▶ Trực tiếp')}${button('Forecast','Dự đoán 1.000 trận')}${button('Manual','Nhập từ FC Mobile')}</div>
 <div class="smActions" id="smControls" hidden>${button('Pause','Tạm dừng',true)}<select id="smSpeed" aria-label="Tốc độ trực tiếp"><option value="900">×1</option><option value="450" selected>×2</option><option value="150">×6</option></select>${button('End','Đến hết trận')}${button('Stop','Bỏ trận thử')}</div>
@@ -265,5 +265,5 @@ window.addEventListener('hashchange',()=>{if(timer&&location.hash!=='#simulator'
 document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)pause()})
 reset();history()
 }
-mount(simulatorModel([...D.clubs.map(t=>t.name==='Maradona XI'?D.mara22:t.name==='Gullit–Totti XI'?D.gullit22:t.name==='Kane XI'?D.kane22:t.name==='Cruyff × Beckenbauer XI'?D.cruyff22:t),D.drogba]),document.getElementById('simulator'))
+mount(simulatorModel(D.preview22.map(t=>t.name==='MCTN'?{...t,strongestLineupSeason20:D.clubs[0].strongestLineupSeason20}:t)),document.getElementById('simulator'))
 })()
