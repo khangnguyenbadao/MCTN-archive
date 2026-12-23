@@ -13,10 +13,10 @@ const profiles={
 'Eusébio–Kempes XI':[.12,.02,0,'Laudrup tìm hai tiền đạo qua trung lộ. Hai hậu vệ cánh gánh phần lớn nhiệm vụ mở biên.'],
 'Kaká × Shevchenko XI':[.10,.06,2,'Gattuso thu hồi bóng để Kaká tăng tốc. Shevchenko canh khoảng trống giữa hai trung vệ.'],
 'Pelé XI':[.18,.01,1,'Garrincha giữ chiều rộng để Pelé và Rivaldo phối hợp trong hành lang trái.'],
-'Maradona XI':[.16,.04,1,'Maradona điều phối sau cặp Romário và Haaland. Rijkaard phải bảo vệ khoảng trống sau lưng.'],
+'Maradona XI':[.16,.04,1,'Maradona điều phối sau cặp Romário và Adriano. Rijkaard phải bảo vệ khoảng trống sau lưng.'],
 'Cruyff × Beckenbauer XI':[.09,.08,3,'Cruyff kéo trung vệ ra khỏi vị trí, Nedvěd bó vào sút xa, Salah chạy chéo từ phải.'],
 'Lewandowski XI':[.08,.01,3,'Ribéry và Robben bó vào. Müller khai thác bóng hai quanh Lewandowski.'],
-'Gullit–Totti XI':[.08,.04,0,'Gullit băng lên từ tuyến hai, Totti tìm Lukaku hoặc đổi cánh cho Bale.'],
+'Gullit–Totti XI':[.08,.04,0,'Gullit băng lên từ tuyến hai, Totti tìm Haaland hoặc đổi cánh cho Bale.'],
 'Rooney XI':[.08,.03,3,'Rooney lùi làm tường cho Lampard băng lên. Kroos có thể chuyển hướng sang Figo.'],
 'Kane XI':[.12,.01,2,'Kane lùi sâu, George Best đi bóng từ phải vào trong, Son băng xuống cột xa.'],
 'R9 XI':[.2,.02,2,'Pedri và Özil tìm đường đưa Ronaldo Nazário vào thế đối mặt.']
@@ -33,10 +33,10 @@ function side(index,plan,peak=false,leftWing="Gordon"){
  const names=rows.flat(),front=rows[0],def=rows.at(-2),pts=form[t.name]
  const players=names.map((name,i)=>{
  const striker=front.includes(name),back=def.includes(name),keeper=i===10
- let finish=/^(CR7|Messi|Ronaldo Nazário|Henry|Lewandowski|Haaland|Romário|Harry Kane|Shevchenko|Van Basten|Pelé|Eusébio|Romelu Lukaku)$/.test(name)
+ let finish=/^(CR7|Messi|Ronaldo Nazário|Henry|Lewandowski|Adriano|Haaland|Romário|Harry Kane|Shevchenko|Van Basten|Pelé|Eusébio|Romelu Lukaku)$/.test(name)
  let creator=/^(Baggio|Zidane|Kaká|Ronaldinho|Michael Laudrup|Maradona|Messi|Zico|Figo|Mesut Özil|Francesco Totti|De Bruyne|Cruyff|Bergkamp|Modrić|Rui Costa)$/.test(name)
  let wing=/Gordon|Kvaratskhelia|Raphinha|Yamal|Salah|Neymar|Nedvěd|Garrincha|Bale|Robben|Ribéry|Saka|Vinícius|Hazard|George Best|Olise|Rodrygo|Son Heung/.test(name)
- let target=/CR7|Haaland|Kane|Lukaku|Lewandowski|Van Basten|Gullit/.test(name)
+ let target=/CR7|Adriano|Haaland|Kane|Lukaku|Lewandowski|Van Basten|Gullit/.test(name)
  return {name,back,keeper,target,finish,creator,wing,shoot:keeper?0:back ? 0.38:finish?6:wing?3.4:striker?3.6:creator?2.6:rows[1].includes(name)?2:1,pass:keeper ? 0.08:creator?5:wing?3:back?1:striker?1.3:2}
  })
  return {...t,rows,rating,players,plan:plan??p[2],natural:p[2],tip:p[3],pts,boost:pts==null?0:(pts-20)*.012,att:rating+p[0]-(has ? 0.05:0),mid:rating+p[1],def:rating-p[0]-p[1]+(has ? 0.1:0)}
@@ -265,5 +265,5 @@ window.addEventListener('hashchange',()=>{if(timer&&location.hash!=='#simulator'
 document.addEventListener('visibilitychange',()=>{if(timer&&document.hidden)pause()})
 reset();history()
 }
-mount(simulatorModel([...D.clubs.map(t=>t.name==='Kane XI'?D.kane22:t.name==='Cruyff × Beckenbauer XI'?D.cruyff22:t),D.drogba]),document.getElementById('simulator'))
+mount(simulatorModel([...D.clubs.map(t=>t.name==='Maradona XI'?D.mara22:t.name==='Gullit–Totti XI'?D.gullit22:t.name==='Kane XI'?D.kane22:t.name==='Cruyff × Beckenbauer XI'?D.cruyff22:t),D.drogba]),document.getElementById('simulator'))
 })()
